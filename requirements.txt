@@ -1,0 +1,11 @@
+# Install torch and torchvision first using the CPU or CUDA instructions in README.md.
+edge-tts==7.4.2
+numpy==2.5.5
+opencv-python==4.14.0.94
+Pillow==12.3.0
+streamlit==1.68.0
+transformers==5.27.1
+ultralytics==8.4.245
+
+# Only CPython 3.12 on Windows x64 can use the bundled tracking/_lsap solver.
+scipy==1.18.0 ; sys_platform != "win32" or platform_machine != "AMD64" or implementation_name != "cpython" or python_version != "3.12"

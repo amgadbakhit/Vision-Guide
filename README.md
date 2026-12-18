@@ -79,83 +79,84 @@ Tracking IDs describe continuity across frames, not verified personal identity.
 
 ## Getting started
 
-### Prerequisites
+Use 64-bit Python 3.12, Git and [Git LFS](https://git-lfs.com/). The reference environment used Python 3.12.9 on Windows x64 with an NVIDIA Quadro P4000. CPU and other platforms have not been independently tested.
 
-- Python 3.12 (the project was tested with Python 3.12.9 on Windows).
-- Git and [Git LFS](https://git-lfs.com/) to obtain the large model files.
-- PyTorch and Torchvision compatible with the target device.
-- NVIDIA GPU and compatible driver for CUDA acceleration, or CPU execution where supported. CPU performance and complete cross-platform operation have not been independently validated.
-- Internet access for the first dependency installation and for Arabic Edge TTS.
+### 1. Clone the repository and download the weights
 
-The verified local development environment used a Quadro P4000 with 8 GB VRAM, Python 3.12.9, CUDA-enabled PyTorch and Torchvision. Use the wheel recommended for your own GPU at [PyTorch](https://pytorch.org/get-started/locally/). Older Pascal GPUs, including the P4000, require a build that supports their compute capability.
-
-### 1. Clone the repository with its model weights
-
-Copy the HTTPS clone URL from this repository's **Code** button, then run:
-
-```powershell
+```sh
 git lfs install
-git clone <repository-url>
+git clone https://github.com/amgadbakhit/Vision-Guide.git
 cd Vision-Guide
 git lfs pull
 ```
 
-Replace `<repository-url>` with the actual GitHub URL. If the clone was given another directory name, navigate to that directory instead.
+If you already cloned the repository, run `git lfs pull` from its root. The app loads models offline, so the `.pt` and `.safetensors` files under `weights/` must contain the actual checkpoints.
 
-Check that the model files under `weights/` were downloaded as real binary checkpoints, not small Git LFS pointer files.
+### 2. Create and activate a virtual environment
 
-### 2. Prepare a Python environment
+Run the commands for your shell from the repository root. Keep the environment active for the remaining steps.
 
-From the repository root:
+**Windows PowerShell**
 
 ```powershell
 py -3.12 -m venv .venv
-$py = ".\.venv\Scripts\python.exe"
-& $py -m pip install --upgrade pip
+.\.venv\Scripts\Activate.ps1
 ```
 
-Install matching PyTorch and Torchvision wheels using the [official installation selector](https://pytorch.org/get-started/locally/). Install them into the same environment, using `& $py -m pip` instead of a global `pip`.
+**Linux or macOS**
 
-If the delivery contains a tested `requirements.txt`, install it:
-
-```powershell
-& $py -m pip install -r requirements.txt
+```sh
+python3.12 -m venv .venv
+source .venv/bin/activate
 ```
 
-**Dependency manifest note:** the latest completion report did not confirm a root requirements file. Until the maintainer supplies a verified manifest, the following is a starting dependency list, based on the integrated project's known packages rather than a validated clean install:
+If PowerShell blocks activation, replace `python` in the commands below with `.\.venv\Scripts\python.exe`.
 
-```powershell
-& $py -m pip install streamlit "opencv-python>=4.10,<5" "Pillow>=10,<13" "numpy>=1.26,<3" ultralytics transformers timm scipy safetensors imageio-ffmpeg edge-tts
-& $py -m pip check
+### 3. Install PyTorch and Torchvision
+
+Choose **one** command before installing `requirements.txt`. Ultralytics depends on PyTorch, so installing the pair first lets you choose the device build.
+
+**CPU on Windows or Linux**
+
+```sh
+python -m pip install torch==2.14.1 torchvision==0.29.1 --index-url https://download.pytorch.org/whl/cpu
 ```
 
-The final application also includes local model source assets and runtime helpers. Keep them in their original relative locations. If the final source imports another package, install it according to the maintainer's verified dependency manifest.
+**NVIDIA CUDA 12.6 on Windows or Linux**
 
-### 3. Verify the device
-
-```powershell
-& $py -c "import torch, torchvision; print('PyTorch:', torch.__version__); print('Torchvision:', torchvision.__version__); print('CUDA:', torch.cuda.is_available()); print('Device:', torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'CPU')"
+```sh
+python -m pip install torch==2.14.1 torchvision==0.29.1 --index-url https://download.pytorch.org/whl/cu126
 ```
 
-### 4. Run Vision Guide
+This matches the `+cu126` builds in the P4000 environment. Use a compatible NVIDIA driver. For a different GPU or CUDA build, check the [official PyTorch wheel combinations](https://pytorch.org/get-started/previous-versions/).
 
-From the project root:
+**macOS (CPU in Vision Guide)**
 
-```powershell
-& $py -m streamlit run app.py
+```sh
+python -m pip install torch==2.14.1 torchvision==0.29.1
 ```
 
-Open the Local URL printed by Streamlit, typically:
+### 4. Install and check the application dependencies
 
-**http://localhost:8501**
-
-For the original Windows development machine, the included launcher may be used instead:
-
-```powershell
-.\run.bat
+```sh
+python -m pip install -r requirements.txt
+python -m pip check
+python -c "import torch, torchvision; print(torch.__version__, torchvision.__version__); print('Device', torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'CPU')"
 ```
 
-The supplied launcher was configured for the original `.venv-p4000` environment. On a different computer, use the explicit Python command above or configure the launcher to point to that computer's own environment. Do not copy a virtual environment from another machine.
+The device check shows what the app will use in automatic mode. The requirements use the bundled tracking solver on Windows x64 with CPython 3.12 and install [SciPy](https://github.com/scipy/scipy/blob/v1.18.0/pyproject.toml) elsewhere. Transformers installs `safetensors` for the Depth Anything checkpoint.
+
+- **Video export** uses the included `imageio_ffmpeg` package and Windows x64 executable. On other platforms, install FFmpeg with the `libx264` encoder and put `ffmpeg` on your `PATH`, or set `IMAGEIO_FFMPEG_EXE` to its full path.
+- **Live camera** works with the built-in browser capture. To enable the optional **Use WebRTC** toggle, run `python -m pip install streamlit-webrtc av`.
+- **Speech** uses an internet connection for Arabic scene guidance. For offline English speech, enable an English browser or system voice. The server-side speech fallback requires Windows.
+
+### 5. Run Vision Guide
+
+```sh
+python -m streamlit run app.py
+```
+
+Open the local URL printed by Streamlit, typically [http://127.0.0.1:8501](http://127.0.0.1:8501). Use the command above for a new installation. The included `run.bat` looks for the original development environment outside the repository.
 
 ## Using the application
 
@@ -233,6 +234,7 @@ Vision_Guide_Final/
 ├── docs/             # Documentation and defense guide
 ├── imageio_ffmpeg/   # Included video runtime helpers
 ├── .streamlit/       # Streamlit configuration
+├── requirements.txt  # Runtime dependencies after PyTorch and Torchvision
 ├── README.md
 ├── run.bat
 └── place_final.bat
@@ -246,10 +248,10 @@ The final refactor report records **20/20 automated regression tests passed**, r
 
 The earlier integrated version had a larger test suite. The final test count alone does not prove identical coverage.
 
-Run the tests defined in the repository using the runner documented by the project maintainer. For example, if the test files use standard unittest discovery:
+To run the regression suite from the repository root with the environment active, use
 
-```powershell
-& $py -m unittest discover -s tests -v
+```sh
+python -m unittest discover -s tests -v
 ```
 
 Physical webcam operation and audible Arabic playback were not verified in the final automated environment.
@@ -260,10 +262,10 @@ Physical webcam operation and audible Arabic playback were not verified in the f
 | --- | --- |
 | Model weights are missing or only a few bytes | Run `git lfs pull` from the repository root and confirm all checkpoint files are present. |
 | CUDA is unavailable | Verify the NVIDIA driver and matching PyTorch/Torchvision wheels. Select CPU if supported by the application. |
-| A dependency is missing | Install it into the same local Python environment used to launch Streamlit, then run `pip check`. |
+| A dependency is missing | Activate the environment used to launch Streamlit, then run `python -m pip install -r requirements.txt` and `python -m pip check`. |
 | Arabic audio produces no sound | Check internet connectivity, confirm `edge-tts` is installed, and try the voice independently. |
 | Camera does not start | Allow camera access in the browser, close other camera applications, and test again. |
-| H.264 export fails | Check that the included video runtime assets and FFmpeg support remain available. |
+| H.264 export fails | Check that the bundled Windows executable is present or point `IMAGEIO_FFMPEG_EXE` to an FFmpeg build with `libx264`. |
 | Slow processing | Select YOLO11n, use a smaller input, and consider disabling optional depth or tracking features where supported. |
 | Port 8501 is busy | Stop the previous Streamlit instance or start the application with another port. |
 
