@@ -1,0 +1,96 @@
+{
+  "model_name": "ssdlite_mobilenet_v3_large",
+  "run_tag": "kaggle_t4_reference",
+  "hardware": {
+    "os": "Linux 6.18.55+",
+    "gpu_name": "Tesla T4",
+    "vram_gb": 14.56,
+    "torch": "2.11.0+cu130",
+    "cuda_runtime": "13.0",
+    "system_ram_gb": 31.35
+  },
+  "batch_size": 1,
+  "timing_method": "cuda_events_synced",
+  "io_excluded_from_timer": true,
+  "warmup_runs": 8,
+  "repeats": 2,
+  "timed_iterations": 100,
+  "error_count": 0,
+  "errors_sample": [],
+  "output_validation": {
+    "checked": 50,
+    "passed": 50
+  },
+  "load_stats": {
+    "load_time_s": 0.211,
+    "rss_before_mb": 2114.26,
+    "rss_after_mb": 2124.3,
+    "ram_delta_mb": 10.04,
+    "vram_after_load_mb": 23.0,
+    "vram_delta_load_mb": 13.34,
+    "vram_peak_load_mb": 23.0
+  },
+  "subset": {
+    "subset_name": "coco_val2017_fixed_50",
+    "count": 50,
+    "seed": 42,
+    "subset_sha256": "a27a261d50fc1d4c7e16bcb0ce7bd7e2ff25f9aef01bf0507eb6632df09b60d1"
+  },
+  "latency_preprocess": {
+    "mean_ms": 0.918,
+    "median_ms": 0.9,
+    "p95_ms": 1.173,
+    "min_ms": 0.484,
+    "max_ms": 1.459,
+    "std_ms": 0.171
+  },
+  "latency_inference": {
+    "mean_ms": 36.93,
+    "median_ms": 36.259,
+    "p95_ms": 46.183,
+    "min_ms": 28.201,
+    "max_ms": 61.397,
+    "std_ms": 5.529
+  },
+  "latency_postprocess": {
+    "mean_ms": 0.326,
+    "median_ms": 0.316,
+    "p95_ms": 0.42,
+    "min_ms": 0.184,
+    "max_ms": 0.616,
+    "std_ms": 0.057
+  },
+  "latency_end_to_end": {
+    "mean_ms": 38.303,
+    "median_ms": 37.594,
+    "p95_ms": 47.451,
+    "min_ms": 29.565,
+    "max_ms": 63.405,
+    "std_ms": 5.568
+  },
+  "fps_inference_only": 27.08,
+  "fps_end_to_end": 26.11,
+  "memory": {
+    "peak_vram_allocated_mb": 67.79,
+    "peak_vram_reserved_mb": 144.0,
+    "rss_baseline_mb": 2135.16,
+    "peak_rss_mb": 2137.47,
+    "rss_growth_mb": 2.31
+  },
+  "extra_meta": {
+    "display_name": "SSDLite MobileNetV3-Large",
+    "source": "torchvision:SSDLite320_MobileNet_V3_Large_Weights.DEFAULT (local cached)",
+    "input_size": 320,
+    "precision": "FP32",
+    "conf_threshold": 0.25,
+    "params_m": 3.44,
+    "weight_size_mb": 13.42,
+    "class_id_scheme": "torchvision_coco91_1_indexed",
+    "person_class_id": [
+      1
+    ],
+    "timing_note": "Infer includes torchvision internal GeneralizedRCNNTransform resize(320)+NMS; compare End-to-End FPS",
+    "images_with_detections_rep0": 0,
+    "total_detections_rep0": 0
+  }
+}

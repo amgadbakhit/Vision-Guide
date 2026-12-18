@@ -1,0 +1,4 @@
+model_key,Model,Input,Params_M,Disk_MB,Prev_Smoke50_mAP,P1_Full_mAP50_95,P1_Full_mAP50,Load_s,Pre_ms_mean,Inf_ms_mean,Post_ms_mean,E2E_ms_mean,E2E_ms_median,E2E_ms_p95,Inf_FPS,E2E_FPS,Peak_VRAM_Alloc_MB,Peak_VRAM_Res_MB,Ref_Pct_8GB_VRAM,RAM_Growth_MB,Valid_Outputs,Errors,Class_ID_Scheme,Person_ID
+yolo11n,YOLO11n,640x640,2.62,5.35,0.3584,PENDING,PENDING,0.066,1.76,11.273,2.029,15.183,14.356,16.681,88.71,65.86,86.01,128.0,1.56,36.02,50/50,0,coco80_0_indexed,[0]
+rtdetr_r18vd,RT-DETR R18VD,640x640,20.17,77.16,0.435,PENDING,PENDING,0.43,4.81,38.628,1.352,44.931,44.446,48.373,25.89,22.26,215.38,302.0,3.69,6.38,50/50,0,hf_id2label_coco80_0_indexed,[0]
+ssdlite_mobilenet_v3_large,SSDLite MobileNetV3-Large,320x320,3.44,13.42,0.2093,PENDING,PENDING,0.211,0.918,36.93,0.326,38.303,37.594,47.451,27.08,26.11,67.79,144.0,1.76,2.31,50/50,0,torchvision_coco91_1_indexed,[1]

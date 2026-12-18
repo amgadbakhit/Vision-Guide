@@ -1,0 +1,370 @@
+{
+  "evaluation_0.001": {
+    "phase": "evaluation_0.001",
+    "target_sizes_order": "(height, width) via pil_img.size[::-1]",
+    "post_process_output_format": "xyxy in original-image pixel coordinates (no additional scaling applied)",
+    "total_boxes": 15000,
+    "x1_lt_0": 754,
+    "y1_lt_0": 625,
+    "x2_gt_w": 977,
+    "y2_gt_h": 130,
+    "min_x1": -8.991,
+    "min_y1": -6.326,
+    "max_x2_minus_w": 40.81,
+    "max_y2_minus_h": 9.281,
+    "representative_clipped_examples": [
+      {
+        "filename": "000000000139.jpg",
+        "img_size_wh": [
+          640,
+          426
+        ],
+        "label": "tv",
+        "score": 0.378,
+        "original_xyxy": [
+          559.57,
+          207.83,
+          640.07,
+          292.71
+        ],
+        "clipped_xyxy": [
+          559.57,
+          207.83,
+          640.0,
+          292.71
+        ]
+      },
+      {
+        "filename": "000000000139.jpg",
+        "img_size_wh": [
+          640,
+          426
+        ],
+        "label": "dining table",
+        "score": 0.3671,
+        "original_xyxy": [
+          126.1,
+          351.42,
+          640.02,
+          424.04
+        ],
+        "clipped_xyxy": [
+          126.1,
+          351.42,
+          640.0,
+          424.04
+        ]
+      },
+      {
+        "filename": "000000000139.jpg",
+        "img_size_wh": [
+          640,
+          426
+        ],
+        "label": "dining table",
+        "score": 0.2795,
+        "original_xyxy": [
+          124.75,
+          352.2,
+          642.26,
+          423.87
+        ],
+        "clipped_xyxy": [
+          124.75,
+          352.2,
+          640.0,
+          423.87
+        ]
+      },
+      {
+        "filename": "000000000139.jpg",
+        "img_size_wh": [
+          640,
+          426
+        ],
+        "label": "refrigerator",
+        "score": 0.2311,
+        "original_xyxy": [
+          549.8,
+          207.81,
+          640.33,
+          357.64
+        ],
+        "clipped_xyxy": [
+          549.8,
+          207.81,
+          640.0,
+          357.64
+        ]
+      },
+      {
+        "filename": "000000000139.jpg",
+        "img_size_wh": [
+          640,
+          426
+        ],
+        "label": "microwave",
+        "score": 0.2204,
+        "original_xyxy": [
+          559.57,
+          207.83,
+          640.07,
+          292.71
+        ],
+        "clipped_xyxy": [
+          559.57,
+          207.83,
+          640.0,
+          292.71
+        ]
+      },
+      {
+        "filename": "000000000139.jpg",
+        "img_size_wh": [
+          640,
+          426
+        ],
+        "label": "book",
+        "score": 0.1959,
+        "original_xyxy": [
+          607.28,
+          286.65,
+          640.22,
+          311.18
+        ],
+        "clipped_xyxy": [
+          607.28,
+          286.65,
+          640.0,
+          311.18
+        ]
+      },
+      {
+        "filename": "000000000139.jpg",
+        "img_size_wh": [
+          640,
+          426
+        ],
+        "label": "oven",
+        "score": 0.1615,
+        "original_xyxy": [
+          559.57,
+          207.83,
+          640.07,
+          292.71
+        ],
+        "clipped_xyxy": [
+          559.57,
+          207.83,
+          640.0,
+          292.71
+        ]
+      },
+      {
+        "filename": "000000000139.jpg",
+        "img_size_wh": [
+          640,
+          426
+        ],
+        "label": "tv",
+        "score": 0.1605,
+        "original_xyxy": [
+          549.8,
+          207.81,
+          640.33,
+          357.64
+        ],
+        "clipped_xyxy": [
+          549.8,
+          207.81,
+          640.0,
+          357.64
+        ]
+      }
+    ]
+  },
+  "deployment_0.35": {
+    "phase": "deployment_0.35",
+    "target_sizes_order": "(height, width) via pil_img.size[::-1]",
+    "post_process_output_format": "xyxy in original-image pixel coordinates (no additional scaling applied)",
+    "total_boxes": 447,
+    "x1_lt_0": 18,
+    "y1_lt_0": 15,
+    "x2_gt_w": 26,
+    "y2_gt_h": 2,
+    "min_x1": -0.882,
+    "min_y1": -1.197,
+    "max_x2_minus_w": 0.989,
+    "max_y2_minus_h": 0.681,
+    "representative_clipped_examples": [
+      {
+        "filename": "000000000139.jpg",
+        "img_size_wh": [
+          640,
+          426
+        ],
+        "label": "tv",
+        "score": 0.378,
+        "original_xyxy": [
+          559.57,
+          207.83,
+          640.07,
+          292.71
+        ],
+        "clipped_xyxy": [
+          559.57,
+          207.83,
+          640.0,
+          292.71
+        ]
+      },
+      {
+        "filename": "000000000139.jpg",
+        "img_size_wh": [
+          640,
+          426
+        ],
+        "label": "dining table",
+        "score": 0.3671,
+        "original_xyxy": [
+          126.1,
+          351.42,
+          640.02,
+          424.04
+        ],
+        "clipped_xyxy": [
+          126.1,
+          351.42,
+          640.0,
+          424.04
+        ]
+      },
+      {
+        "filename": "000000000776.jpg",
+        "img_size_wh": [
+          428,
+          640
+        ],
+        "label": "teddy bear",
+        "score": 0.6021,
+        "original_xyxy": [
+          93.88,
+          -1.2,
+          428.37,
+          529.63
+        ],
+        "clipped_xyxy": [
+          93.88,
+          0.0,
+          428.0,
+          529.63
+        ]
+      },
+      {
+        "filename": "000000000885.jpg",
+        "img_size_wh": [
+          640,
+          427
+        ],
+        "label": "person",
+        "score": 0.9024,
+        "original_xyxy": [
+          594.6,
+          25.9,
+          640.1,
+          251.11
+        ],
+        "clipped_xyxy": [
+          594.6,
+          25.9,
+          640.0,
+          251.11
+        ]
+      },
+      {
+        "filename": "000000000885.jpg",
+        "img_size_wh": [
+          640,
+          427
+        ],
+        "label": "person",
+        "score": 0.7191,
+        "original_xyxy": [
+          419.69,
+          -0.11,
+          470.42,
+          13.94
+        ],
+        "clipped_xyxy": [
+          419.69,
+          0.0,
+          470.42,
+          13.94
+        ]
+      },
+      {
+        "filename": "000000000885.jpg",
+        "img_size_wh": [
+          640,
+          427
+        ],
+        "label": "person",
+        "score": 0.6456,
+        "original_xyxy": [
+          499.08,
+          -0.14,
+          575.57,
+          15.26
+        ],
+        "clipped_xyxy": [
+          499.08,
+          0.0,
+          575.57,
+          15.26
+        ]
+      },
+      {
+        "filename": "000000000885.jpg",
+        "img_size_wh": [
+          640,
+          427
+        ],
+        "label": "person",
+        "score": 0.4861,
+        "original_xyxy": [
+          261.99,
+          -0.19,
+          331.59,
+          12.33
+        ],
+        "clipped_xyxy": [
+          261.99,
+          0.0,
+          331.59,
+          12.33
+        ]
+      },
+      {
+        "filename": "000000000885.jpg",
+        "img_size_wh": [
+          640,
+          427
+        ],
+        "label": "person",
+        "score": 0.4656,
+        "original_xyxy": [
+          184.07,
+          -0.22,
+          253.78,
+          11.18
+        ],
+        "clipped_xyxy": [
+          184.07,
+          0.0,
+          253.78,
+          11.18
+        ]
+      }
+    ]
+  }
+}

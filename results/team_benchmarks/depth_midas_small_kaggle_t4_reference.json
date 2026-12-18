@@ -1,0 +1,102 @@
+{
+  "model_name": "midas_small",
+  "run_tag": "kaggle_t4_reference",
+  "hardware": {
+    "os": "Linux 6.18.55+",
+    "gpu_name": "Tesla T4",
+    "vram_gb": 14.56,
+    "torch": "2.11.0+cu130",
+    "cuda_runtime": "13.0",
+    "system_ram_gb": 31.35
+  },
+  "batch_size": 1,
+  "timing_method": "cuda_events_synced",
+  "io_excluded_from_timer": true,
+  "warmup_runs": 8,
+  "repeats": 2,
+  "timed_iterations": 100,
+  "error_count": 0,
+  "errors_sample": [],
+  "output_validation": {
+    "checked": 50,
+    "passed": 50
+  },
+  "load_stats": {
+    "load_time_s": 0.682,
+    "rss_before_mb": 2339.89,
+    "rss_after_mb": 2340.19,
+    "ram_delta_mb": 0.3,
+    "vram_after_load_mb": 204.46,
+    "vram_delta_load_mb": 84.76,
+    "vram_peak_load_mb": 204.46
+  },
+  "subset": {
+    "subset_name": "coco_val2017_fixed_50",
+    "count": 50,
+    "seed": 42,
+    "subset_sha256": "a27a261d50fc1d4c7e16bcb0ce7bd7e2ff25f9aef01bf0507eb6632df09b60d1"
+  },
+  "latency_preprocess": {
+    "mean_ms": 3.964,
+    "median_ms": 3.827,
+    "p95_ms": 5.166,
+    "min_ms": 2.625,
+    "max_ms": 6.166,
+    "std_ms": 0.616
+  },
+  "latency_inference": {
+    "mean_ms": 15.36,
+    "median_ms": 15.253,
+    "p95_ms": 17.617,
+    "min_ms": 12.588,
+    "max_ms": 20.134,
+    "std_ms": 1.647
+  },
+  "latency_postprocess": {
+    "mean_ms": 0.926,
+    "median_ms": 0.945,
+    "p95_ms": 1.135,
+    "min_ms": 0.335,
+    "max_ms": 1.246,
+    "std_ms": 0.151
+  },
+  "latency_end_to_end": {
+    "mean_ms": 20.363,
+    "median_ms": 20.354,
+    "p95_ms": 23.036,
+    "min_ms": 16.466,
+    "max_ms": 27.03,
+    "std_ms": 1.977
+  },
+  "fps_inference_only": 65.1,
+  "fps_end_to_end": 49.11,
+  "memory": {
+    "peak_vram_allocated_mb": 231.24,
+    "peak_vram_reserved_mb": 258.0,
+    "rss_baseline_mb": 2340.19,
+    "peak_rss_mb": 2340.19,
+    "rss_growth_mb": 0.0
+  },
+  "extra_meta": {
+    "display_name": "MiDaS Small (v2.1)",
+    "source": "torch_hub:intel-isl/MiDaS (MiDaS_small)",
+    "precision": "FP32",
+    "depth_type": "relative",
+    "output_convention": "relative_inverse_depth_higher_is_closer",
+    "params_m": 21.32,
+    "weight_size_mb": 81.78,
+    "sample_input_tensor_shape_img0": [
+      1,
+      3,
+      192,
+      256
+    ],
+    "preprocessing_summary": "RGB -> MiDaS small_transform (aspect-preserving, ~256px) -> float32 tensor -> bicubic resize to (H,W)",
+    "processor_config": {
+      "transform": "intel-isl/MiDaS small_transform"
+    },
+    "metric_error_claim": "NONE \u2014 COCO val2017 has no ground-truth depth (no RMSE/AbsRel claimed).",
+    "non_trivial_maps_rep0": "50/50",
+    "mean_norm_std_rep0": 0.268
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "evaluation_confidence_threshold": 0.001,
+  "models": {
+    "YOLO11n": {
+      "model": "YOLO11n",
+      "images_evaluated": 5000,
+      "unique_images_verified": true,
+      "total_detections_submitted": 466872,
+      "unknown_predictions": 0,
+      "unmapped_labels": [],
+      "iou_thresholds": [
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9,
+        0.95
+      ],
+      "max_dets": [
+        1,
+        10,
+        100
+      ],
+      "AP_50_95": 0.383,
+      "AP_50": 0.5502,
+      "AP_75": 0.4077,
+      "AP_small": 0.191,
+      "AP_medium": 0.4195,
+      "AP_large": 0.5564,
+      "AR_maxDets_1": 0.3104,
+      "AR_maxDets_10": 0.4937,
+      "AR_maxDets_100": 0.5296,
+      "AR_small": 0.3077,
+      "AR_medium": 0.5885,
+      "AR_large": 0.706
+    },
+    "RT-DETR R18VD": {
+      "model": "RT-DETR R18VD",
+      "images_evaluated": 5000,
+      "unique_images_verified": true,
+      "total_detections_submitted": 1500000,
+      "unknown_predictions": 0,
+      "unmapped_labels": [],
+      "iou_thresholds": [
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9,
+        0.95
+      ],
+      "max_dets": [
+        1,
+        10,
+        100
+      ],
+      "AP_50_95": 0.4642,
+      "AP_50": 0.6372,
+      "AP_75": 0.5028,
+      "AP_small": 0.2839,
+      "AP_medium": 0.4968,
+      "AP_large": 0.6295,
+      "AR_maxDets_1": 0.3628,
+      "AR_maxDets_10": 0.6167,
+      "AR_maxDets_100": 0.6872,
+      "AR_small": 0.4972,
+      "AR_medium": 0.7338,
+      "AR_large": 0.8583
+    },
+    "SSDLite MobileNetV3-Large": {
+      "model": "SSDLite MobileNetV3-Large",
+      "images_evaluated": 5000,
+      "unique_images_verified": true,
+      "total_detections_submitted": 1498338,
+      "unknown_predictions": 0,
+      "unmapped_labels": [],
+      "iou_thresholds": [
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9,
+        0.95
+      ],
+      "max_dets": [
+        1,
+        10,
+        100
+      ],
+      "AP_50_95": 0.2127,
+      "AP_50": 0.343,
+      "AP_75": 0.2208,
+      "AP_small": 0.0108,
+      "AP_medium": 0.2016,
+      "AP_large": 0.4436,
+      "AR_maxDets_1": 0.2084,
+      "AR_maxDets_10": 0.3068,
+      "AR_maxDets_100": 0.3338,
+      "AR_small": 0.0425,
+      "AR_medium": 0.3443,
+      "AR_large": 0.6428
+    }
+  }
+}

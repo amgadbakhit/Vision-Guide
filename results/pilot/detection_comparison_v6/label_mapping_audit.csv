@@ -1,0 +1,252 @@
+model,raw_label,normalized_label,coco_category_id,is_mapped,status
+YOLO11n,person,person,1.0,True,exact
+YOLO11n,bicycle,bicycle,2.0,True,exact
+YOLO11n,car,car,3.0,True,exact
+YOLO11n,motorcycle,motorcycle,4.0,True,exact
+YOLO11n,airplane,airplane,5.0,True,exact
+YOLO11n,bus,bus,6.0,True,exact
+YOLO11n,train,train,7.0,True,exact
+YOLO11n,truck,truck,8.0,True,exact
+YOLO11n,boat,boat,9.0,True,exact
+YOLO11n,traffic light,traffic light,10.0,True,exact
+YOLO11n,fire hydrant,fire hydrant,11.0,True,exact
+YOLO11n,stop sign,stop sign,13.0,True,exact
+YOLO11n,parking meter,parking meter,14.0,True,exact
+YOLO11n,bench,bench,15.0,True,exact
+YOLO11n,bird,bird,16.0,True,exact
+YOLO11n,cat,cat,17.0,True,exact
+YOLO11n,dog,dog,18.0,True,exact
+YOLO11n,horse,horse,19.0,True,exact
+YOLO11n,sheep,sheep,20.0,True,exact
+YOLO11n,cow,cow,21.0,True,exact
+YOLO11n,elephant,elephant,22.0,True,exact
+YOLO11n,bear,bear,23.0,True,exact
+YOLO11n,zebra,zebra,24.0,True,exact
+YOLO11n,giraffe,giraffe,25.0,True,exact
+YOLO11n,backpack,backpack,27.0,True,exact
+YOLO11n,umbrella,umbrella,28.0,True,exact
+YOLO11n,handbag,handbag,31.0,True,exact
+YOLO11n,tie,tie,32.0,True,exact
+YOLO11n,suitcase,suitcase,33.0,True,exact
+YOLO11n,frisbee,frisbee,34.0,True,exact
+YOLO11n,skis,skis,35.0,True,exact
+YOLO11n,snowboard,snowboard,36.0,True,exact
+YOLO11n,sports ball,sports ball,37.0,True,exact
+YOLO11n,kite,kite,38.0,True,exact
+YOLO11n,baseball bat,baseball bat,39.0,True,exact
+YOLO11n,baseball glove,baseball glove,40.0,True,exact
+YOLO11n,skateboard,skateboard,41.0,True,exact
+YOLO11n,surfboard,surfboard,42.0,True,exact
+YOLO11n,tennis racket,tennis racket,43.0,True,exact
+YOLO11n,bottle,bottle,44.0,True,exact
+YOLO11n,wine glass,wine glass,46.0,True,exact
+YOLO11n,cup,cup,47.0,True,exact
+YOLO11n,fork,fork,48.0,True,exact
+YOLO11n,knife,knife,49.0,True,exact
+YOLO11n,spoon,spoon,50.0,True,exact
+YOLO11n,bowl,bowl,51.0,True,exact
+YOLO11n,banana,banana,52.0,True,exact
+YOLO11n,apple,apple,53.0,True,exact
+YOLO11n,sandwich,sandwich,54.0,True,exact
+YOLO11n,orange,orange,55.0,True,exact
+YOLO11n,broccoli,broccoli,56.0,True,exact
+YOLO11n,carrot,carrot,57.0,True,exact
+YOLO11n,hot dog,hot dog,58.0,True,exact
+YOLO11n,pizza,pizza,59.0,True,exact
+YOLO11n,donut,donut,60.0,True,exact
+YOLO11n,cake,cake,61.0,True,exact
+YOLO11n,chair,chair,62.0,True,exact
+YOLO11n,couch,couch,63.0,True,exact
+YOLO11n,potted plant,potted plant,64.0,True,exact
+YOLO11n,bed,bed,65.0,True,exact
+YOLO11n,dining table,dining table,67.0,True,exact
+YOLO11n,toilet,toilet,70.0,True,exact
+YOLO11n,tv,tv,72.0,True,exact
+YOLO11n,laptop,laptop,73.0,True,exact
+YOLO11n,mouse,mouse,74.0,True,exact
+YOLO11n,remote,remote,75.0,True,exact
+YOLO11n,keyboard,keyboard,76.0,True,exact
+YOLO11n,cell phone,cell phone,77.0,True,exact
+YOLO11n,microwave,microwave,78.0,True,exact
+YOLO11n,oven,oven,79.0,True,exact
+YOLO11n,toaster,toaster,80.0,True,exact
+YOLO11n,sink,sink,81.0,True,exact
+YOLO11n,refrigerator,refrigerator,82.0,True,exact
+YOLO11n,book,book,84.0,True,exact
+YOLO11n,clock,clock,85.0,True,exact
+YOLO11n,vase,vase,86.0,True,exact
+YOLO11n,scissors,scissors,87.0,True,exact
+YOLO11n,teddy bear,teddy bear,88.0,True,exact
+YOLO11n,hair drier,hair drier,89.0,True,exact
+YOLO11n,toothbrush,toothbrush,90.0,True,exact
+RT-DETR R18VD,person,person,1.0,True,exact
+RT-DETR R18VD,bicycle,bicycle,2.0,True,exact
+RT-DETR R18VD,car,car,3.0,True,exact
+RT-DETR R18VD,motorbike,motorbike,,False,unmapped
+RT-DETR R18VD,aeroplane,airplane,5.0,True,aliased
+RT-DETR R18VD,bus,bus,6.0,True,exact
+RT-DETR R18VD,train,train,7.0,True,exact
+RT-DETR R18VD,truck,truck,8.0,True,exact
+RT-DETR R18VD,boat,boat,9.0,True,exact
+RT-DETR R18VD,traffic light,traffic light,10.0,True,exact
+RT-DETR R18VD,fire hydrant,fire hydrant,11.0,True,exact
+RT-DETR R18VD,stop sign,stop sign,13.0,True,exact
+RT-DETR R18VD,parking meter,parking meter,14.0,True,exact
+RT-DETR R18VD,bench,bench,15.0,True,exact
+RT-DETR R18VD,bird,bird,16.0,True,exact
+RT-DETR R18VD,cat,cat,17.0,True,exact
+RT-DETR R18VD,dog,dog,18.0,True,exact
+RT-DETR R18VD,horse,horse,19.0,True,exact
+RT-DETR R18VD,sheep,sheep,20.0,True,exact
+RT-DETR R18VD,cow,cow,21.0,True,exact
+RT-DETR R18VD,elephant,elephant,22.0,True,exact
+RT-DETR R18VD,bear,bear,23.0,True,exact
+RT-DETR R18VD,zebra,zebra,24.0,True,exact
+RT-DETR R18VD,giraffe,giraffe,25.0,True,exact
+RT-DETR R18VD,backpack,backpack,27.0,True,exact
+RT-DETR R18VD,umbrella,umbrella,28.0,True,exact
+RT-DETR R18VD,handbag,handbag,31.0,True,exact
+RT-DETR R18VD,tie,tie,32.0,True,exact
+RT-DETR R18VD,suitcase,suitcase,33.0,True,exact
+RT-DETR R18VD,frisbee,frisbee,34.0,True,exact
+RT-DETR R18VD,skis,skis,35.0,True,exact
+RT-DETR R18VD,snowboard,snowboard,36.0,True,exact
+RT-DETR R18VD,sports ball,sports ball,37.0,True,exact
+RT-DETR R18VD,kite,kite,38.0,True,exact
+RT-DETR R18VD,baseball bat,baseball bat,39.0,True,exact
+RT-DETR R18VD,baseball glove,baseball glove,40.0,True,exact
+RT-DETR R18VD,skateboard,skateboard,41.0,True,exact
+RT-DETR R18VD,surfboard,surfboard,42.0,True,exact
+RT-DETR R18VD,tennis racket,tennis racket,43.0,True,exact
+RT-DETR R18VD,bottle,bottle,44.0,True,exact
+RT-DETR R18VD,wine glass,wine glass,46.0,True,exact
+RT-DETR R18VD,cup,cup,47.0,True,exact
+RT-DETR R18VD,fork,fork,48.0,True,exact
+RT-DETR R18VD,knife,knife,49.0,True,exact
+RT-DETR R18VD,spoon,spoon,50.0,True,exact
+RT-DETR R18VD,bowl,bowl,51.0,True,exact
+RT-DETR R18VD,banana,banana,52.0,True,exact
+RT-DETR R18VD,apple,apple,53.0,True,exact
+RT-DETR R18VD,sandwich,sandwich,54.0,True,exact
+RT-DETR R18VD,orange,orange,55.0,True,exact
+RT-DETR R18VD,broccoli,broccoli,56.0,True,exact
+RT-DETR R18VD,carrot,carrot,57.0,True,exact
+RT-DETR R18VD,hot dog,hot dog,58.0,True,exact
+RT-DETR R18VD,pizza,pizza,59.0,True,exact
+RT-DETR R18VD,donut,donut,60.0,True,exact
+RT-DETR R18VD,cake,cake,61.0,True,exact
+RT-DETR R18VD,chair,chair,62.0,True,exact
+RT-DETR R18VD,sofa,couch,63.0,True,aliased
+RT-DETR R18VD,pottedplant,potted plant,64.0,True,aliased
+RT-DETR R18VD,bed,bed,65.0,True,exact
+RT-DETR R18VD,diningtable,dining table,67.0,True,aliased
+RT-DETR R18VD,toilet,toilet,70.0,True,exact
+RT-DETR R18VD,tvmonitor,tv,72.0,True,aliased
+RT-DETR R18VD,laptop,laptop,73.0,True,exact
+RT-DETR R18VD,mouse,mouse,74.0,True,exact
+RT-DETR R18VD,remote,remote,75.0,True,exact
+RT-DETR R18VD,keyboard,keyboard,76.0,True,exact
+RT-DETR R18VD,cell phone,cell phone,77.0,True,exact
+RT-DETR R18VD,microwave,microwave,78.0,True,exact
+RT-DETR R18VD,oven,oven,79.0,True,exact
+RT-DETR R18VD,toaster,toaster,80.0,True,exact
+RT-DETR R18VD,sink,sink,81.0,True,exact
+RT-DETR R18VD,refrigerator,refrigerator,82.0,True,exact
+RT-DETR R18VD,book,book,84.0,True,exact
+RT-DETR R18VD,clock,clock,85.0,True,exact
+RT-DETR R18VD,vase,vase,86.0,True,exact
+RT-DETR R18VD,scissors,scissors,87.0,True,exact
+RT-DETR R18VD,teddy bear,teddy bear,88.0,True,exact
+RT-DETR R18VD,hair drier,hair drier,89.0,True,exact
+RT-DETR R18VD,toothbrush,toothbrush,90.0,True,exact
+SSDLite MobileNetV3-Large,__background__,__background__,,False,placeholder_ignored
+SSDLite MobileNetV3-Large,person,person,1.0,True,exact
+SSDLite MobileNetV3-Large,bicycle,bicycle,2.0,True,exact
+SSDLite MobileNetV3-Large,car,car,3.0,True,exact
+SSDLite MobileNetV3-Large,motorcycle,motorcycle,4.0,True,exact
+SSDLite MobileNetV3-Large,airplane,airplane,5.0,True,exact
+SSDLite MobileNetV3-Large,bus,bus,6.0,True,exact
+SSDLite MobileNetV3-Large,train,train,7.0,True,exact
+SSDLite MobileNetV3-Large,truck,truck,8.0,True,exact
+SSDLite MobileNetV3-Large,boat,boat,9.0,True,exact
+SSDLite MobileNetV3-Large,traffic light,traffic light,10.0,True,exact
+SSDLite MobileNetV3-Large,fire hydrant,fire hydrant,11.0,True,exact
+SSDLite MobileNetV3-Large,N/A,N/A,,False,placeholder_ignored
+SSDLite MobileNetV3-Large,stop sign,stop sign,13.0,True,exact
+SSDLite MobileNetV3-Large,parking meter,parking meter,14.0,True,exact
+SSDLite MobileNetV3-Large,bench,bench,15.0,True,exact
+SSDLite MobileNetV3-Large,bird,bird,16.0,True,exact
+SSDLite MobileNetV3-Large,cat,cat,17.0,True,exact
+SSDLite MobileNetV3-Large,dog,dog,18.0,True,exact
+SSDLite MobileNetV3-Large,horse,horse,19.0,True,exact
+SSDLite MobileNetV3-Large,sheep,sheep,20.0,True,exact
+SSDLite MobileNetV3-Large,cow,cow,21.0,True,exact
+SSDLite MobileNetV3-Large,elephant,elephant,22.0,True,exact
+SSDLite MobileNetV3-Large,bear,bear,23.0,True,exact
+SSDLite MobileNetV3-Large,zebra,zebra,24.0,True,exact
+SSDLite MobileNetV3-Large,giraffe,giraffe,25.0,True,exact
+SSDLite MobileNetV3-Large,N/A,N/A,,False,placeholder_ignored
+SSDLite MobileNetV3-Large,backpack,backpack,27.0,True,exact
+SSDLite MobileNetV3-Large,umbrella,umbrella,28.0,True,exact
+SSDLite MobileNetV3-Large,N/A,N/A,,False,placeholder_ignored
+SSDLite MobileNetV3-Large,N/A,N/A,,False,placeholder_ignored
+SSDLite MobileNetV3-Large,handbag,handbag,31.0,True,exact
+SSDLite MobileNetV3-Large,tie,tie,32.0,True,exact
+SSDLite MobileNetV3-Large,suitcase,suitcase,33.0,True,exact
+SSDLite MobileNetV3-Large,frisbee,frisbee,34.0,True,exact
+SSDLite MobileNetV3-Large,skis,skis,35.0,True,exact
+SSDLite MobileNetV3-Large,snowboard,snowboard,36.0,True,exact
+SSDLite MobileNetV3-Large,sports ball,sports ball,37.0,True,exact
+SSDLite MobileNetV3-Large,kite,kite,38.0,True,exact
+SSDLite MobileNetV3-Large,baseball bat,baseball bat,39.0,True,exact
+SSDLite MobileNetV3-Large,baseball glove,baseball glove,40.0,True,exact
+SSDLite MobileNetV3-Large,skateboard,skateboard,41.0,True,exact
+SSDLite MobileNetV3-Large,surfboard,surfboard,42.0,True,exact
+SSDLite MobileNetV3-Large,tennis racket,tennis racket,43.0,True,exact
+SSDLite MobileNetV3-Large,bottle,bottle,44.0,True,exact
+SSDLite MobileNetV3-Large,N/A,N/A,,False,placeholder_ignored
+SSDLite MobileNetV3-Large,wine glass,wine glass,46.0,True,exact
+SSDLite MobileNetV3-Large,cup,cup,47.0,True,exact
+SSDLite MobileNetV3-Large,fork,fork,48.0,True,exact
+SSDLite MobileNetV3-Large,knife,knife,49.0,True,exact
+SSDLite MobileNetV3-Large,spoon,spoon,50.0,True,exact
+SSDLite MobileNetV3-Large,bowl,bowl,51.0,True,exact
+SSDLite MobileNetV3-Large,banana,banana,52.0,True,exact
+SSDLite MobileNetV3-Large,apple,apple,53.0,True,exact
+SSDLite MobileNetV3-Large,sandwich,sandwich,54.0,True,exact
+SSDLite MobileNetV3-Large,orange,orange,55.0,True,exact
+SSDLite MobileNetV3-Large,broccoli,broccoli,56.0,True,exact
+SSDLite MobileNetV3-Large,carrot,carrot,57.0,True,exact
+SSDLite MobileNetV3-Large,hot dog,hot dog,58.0,True,exact
+SSDLite MobileNetV3-Large,pizza,pizza,59.0,True,exact
+SSDLite MobileNetV3-Large,donut,donut,60.0,True,exact
+SSDLite MobileNetV3-Large,cake,cake,61.0,True,exact
+SSDLite MobileNetV3-Large,chair,chair,62.0,True,exact
+SSDLite MobileNetV3-Large,couch,couch,63.0,True,exact
+SSDLite MobileNetV3-Large,potted plant,potted plant,64.0,True,exact
+SSDLite MobileNetV3-Large,bed,bed,65.0,True,exact
+SSDLite MobileNetV3-Large,N/A,N/A,,False,placeholder_ignored
+SSDLite MobileNetV3-Large,dining table,dining table,67.0,True,exact
+SSDLite MobileNetV3-Large,N/A,N/A,,False,placeholder_ignored
+SSDLite MobileNetV3-Large,N/A,N/A,,False,placeholder_ignored
+SSDLite MobileNetV3-Large,toilet,toilet,70.0,True,exact
+SSDLite MobileNetV3-Large,N/A,N/A,,False,placeholder_ignored
+SSDLite MobileNetV3-Large,tv,tv,72.0,True,exact
+SSDLite MobileNetV3-Large,laptop,laptop,73.0,True,exact
+SSDLite MobileNetV3-Large,mouse,mouse,74.0,True,exact
+SSDLite MobileNetV3-Large,remote,remote,75.0,True,exact
+SSDLite MobileNetV3-Large,keyboard,keyboard,76.0,True,exact
+SSDLite MobileNetV3-Large,cell phone,cell phone,77.0,True,exact
+SSDLite MobileNetV3-Large,microwave,microwave,78.0,True,exact
+SSDLite MobileNetV3-Large,oven,oven,79.0,True,exact
+SSDLite MobileNetV3-Large,toaster,toaster,80.0,True,exact
+SSDLite MobileNetV3-Large,sink,sink,81.0,True,exact
+SSDLite MobileNetV3-Large,refrigerator,refrigerator,82.0,True,exact
+SSDLite MobileNetV3-Large,N/A,N/A,,False,placeholder_ignored
+SSDLite MobileNetV3-Large,book,book,84.0,True,exact
+SSDLite MobileNetV3-Large,clock,clock,85.0,True,exact
+SSDLite MobileNetV3-Large,vase,vase,86.0,True,exact
+SSDLite MobileNetV3-Large,scissors,scissors,87.0,True,exact
+SSDLite MobileNetV3-Large,teddy bear,teddy bear,88.0,True,exact
+SSDLite MobileNetV3-Large,hair drier,hair drier,89.0,True,exact
+SSDLite MobileNetV3-Large,toothbrush,toothbrush,90.0,True,exact

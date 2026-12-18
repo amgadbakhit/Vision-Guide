@@ -1,0 +1,56 @@
+{
+  "status": "ALL_PASSED",
+  "relocated_root": "/tmp/_vision_guide_relocated_verify_tmp",
+  "hf_hub_offline_env": "1",
+  "yolo_offline_env": "true",
+  "torch_hub_dir": "/root/.cache/torch/hub",
+  "sha256_verified_files": 48,
+  "sha256_mismatches": 0,
+  "imported_module_paths": {
+    "detector": "/tmp/_vision_guide_relocated_verify_tmp/modules/detector.py",
+    "depth_estimator": "/tmp/_vision_guide_relocated_verify_tmp/modules/depth_estimator.py",
+    "tracker": "/tmp/_vision_guide_relocated_verify_tmp/modules/tracker.py"
+  },
+  "test_image_wh": [
+    521,
+    421
+  ],
+  "checks": {
+    "detector_yolo11n": {
+      "ok": true,
+      "num_detections": 5
+    },
+    "detector_rtdetr_r18vd": {
+      "ok": true,
+      "num_detections": 14
+    },
+    "detector_ssdlite_mobilenet_v3_large": {
+      "ok": true,
+      "num_detections": 5
+    },
+    "depth_midas_small": {
+      "ok": true,
+      "shape": [
+        421,
+        521
+      ],
+      "norm_std": 0.3615
+    },
+    "depth_depth_anything_v2_small": {
+      "ok": true,
+      "shape": [
+        421,
+        521
+      ],
+      "norm_std": 0.3789
+    },
+    "tracker_bytetrack": {
+      "ok": true,
+      "active_tracks_frame1": 5
+    },
+    "tracker_sort": {
+      "ok": true,
+      "active_tracks_frame1": 5
+    }
+  }
+}

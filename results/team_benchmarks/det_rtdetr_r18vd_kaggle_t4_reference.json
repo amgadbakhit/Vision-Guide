@@ -1,0 +1,96 @@
+{
+  "model_name": "rtdetr_r18vd",
+  "run_tag": "kaggle_t4_reference",
+  "hardware": {
+    "os": "Linux 6.18.55+",
+    "gpu_name": "Tesla T4",
+    "vram_gb": 14.56,
+    "torch": "2.11.0+cu130",
+    "cuda_runtime": "13.0",
+    "system_ram_gb": 31.35
+  },
+  "batch_size": 1,
+  "timing_method": "cuda_events_synced",
+  "io_excluded_from_timer": true,
+  "warmup_runs": 8,
+  "repeats": 2,
+  "timed_iterations": 100,
+  "error_count": 0,
+  "errors_sample": [],
+  "output_validation": {
+    "checked": 50,
+    "passed": 50
+  },
+  "load_stats": {
+    "load_time_s": 0.43,
+    "rss_before_mb": 1831.87,
+    "rss_after_mb": 1832.1,
+    "ram_delta_mb": 0.23,
+    "vram_after_load_mb": 85.25,
+    "vram_delta_load_mb": 77.13,
+    "vram_peak_load_mb": 85.25
+  },
+  "subset": {
+    "subset_name": "coco_val2017_fixed_50",
+    "count": 50,
+    "seed": 42,
+    "subset_sha256": "a27a261d50fc1d4c7e16bcb0ce7bd7e2ff25f9aef01bf0507eb6632df09b60d1"
+  },
+  "latency_preprocess": {
+    "mean_ms": 4.81,
+    "median_ms": 4.74,
+    "p95_ms": 5.912,
+    "min_ms": 3.57,
+    "max_ms": 7.507,
+    "std_ms": 0.668
+  },
+  "latency_inference": {
+    "mean_ms": 38.628,
+    "median_ms": 38.296,
+    "p95_ms": 41.03,
+    "min_ms": 37.098,
+    "max_ms": 46.045,
+    "std_ms": 1.391
+  },
+  "latency_postprocess": {
+    "mean_ms": 1.352,
+    "median_ms": 1.296,
+    "p95_ms": 1.76,
+    "min_ms": 1.074,
+    "max_ms": 2.211,
+    "std_ms": 0.229
+  },
+  "latency_end_to_end": {
+    "mean_ms": 44.931,
+    "median_ms": 44.446,
+    "p95_ms": 48.373,
+    "min_ms": 42.831,
+    "max_ms": 54.816,
+    "std_ms": 1.841
+  },
+  "fps_inference_only": 25.89,
+  "fps_end_to_end": 22.26,
+  "memory": {
+    "peak_vram_allocated_mb": 215.38,
+    "peak_vram_reserved_mb": 302.0,
+    "rss_baseline_mb": 2107.88,
+    "peak_rss_mb": 2114.26,
+    "rss_growth_mb": 6.38
+  },
+  "extra_meta": {
+    "display_name": "RT-DETR R18VD",
+    "source": "huggingface:PekingU/rtdetr_r18vd (local cached)",
+    "input_size": 640,
+    "precision": "FP32",
+    "conf_threshold": 0.25,
+    "params_m": 20.17,
+    "weight_size_mb": 77.16,
+    "class_id_scheme": "hf_id2label_coco80_0_indexed",
+    "person_class_id": [
+      0
+    ],
+    "timing_note": "Preprocess=HF processor (640x640)+to(device); Infer=HF forward; Postprocess=target_sizes=[H,W]",
+    "images_with_detections_rep0": 0,
+    "total_detections_rep0": 0
+  }
+}

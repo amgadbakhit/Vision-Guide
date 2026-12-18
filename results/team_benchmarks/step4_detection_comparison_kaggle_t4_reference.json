@@ -1,0 +1,129 @@
+{
+  "run_tag": "kaggle_t4_reference",
+  "gpu_name": "Tesla T4",
+  "same_subset_sha256": true,
+  "all_batch_size_1": true,
+  "decision_status": "PENDING_NO_FINAL_WINNER",
+  "decision_reason": "Person 1 corrected Full COCO (5,000 imgs) metrics are still PENDING | Current timings come from Tesla T4 (kaggle_t4_reference), NOT local Windows Quadro P4000",
+  "winner_locked": false,
+  "class_id_warning": "ALIGN NEEDED: Models use different class_id indexing (YOLO11n & RT-DETR R18VD = 0-indexed COCO-80 where person=0; TorchVision SSDLite = 1-indexed COCO-91 where person=1). Confirm canonical mapping with Person 1 & Person 3 before final integration.",
+  "five_dimension_matrix": [
+    {
+      "dimension": "Accuracy",
+      "question": "Which model achieves the best corrected Full COCO mAP?",
+      "current_status": "PENDING_PERSON_1",
+      "evidence": "Awaiting Person 1 Full COCO val2017 (5,000 imgs). Preliminary 50-img smoke mAP50-95 only: YOLO11n=0.3584, RT-DETR=0.4350, SSDLite=0.2093."
+    },
+    {
+      "dimension": "Speed",
+      "question": "Which model gives suitable FPS and low latency on P4000?",
+      "current_status": "REFERENCE_ONLY (kaggle_t4_reference)",
+      "evidence": "Fastest E2E on current GPU: YOLO11n (65.86 FPS, mean=15.18 ms, p95=16.68 ms). Must be re-measured on Windows Quadro P4000."
+    },
+    {
+      "dimension": "Memory",
+      "question": "Does VRAM stay within 8 GB alongside Depth + Tracking + UI?",
+      "current_status": "REFERENCE_ONLY (kaggle_t4_reference)",
+      "evidence": "Lowest peak reserved VRAM on current GPU: YOLO11n (128.0 MB). Final headroom check requires running Detection + Depth + Tracker together on Quadro P4000."
+    },
+    {
+      "dimension": "Stability",
+      "question": "Does inference run across varied images with zero crashes/errors?",
+      "current_status": "PASS",
+      "evidence": {
+        "YOLO11n": "50/50 valid, 0 errors",
+        "RT-DETR R18VD": "50/50 valid, 0 errors",
+        "SSDLite MobileNetV3-Large": "50/50 valid, 0 errors"
+      }
+    },
+    {
+      "dimension": "Integration",
+      "question": "Are outputs compatible with Tracking, Depth, and UI contracts?",
+      "current_status": "CONTRACT_VERIFIED_ALIGN_CLASS_ID",
+      "evidence": "All 3 match modules/detector.py JSON schema. ALIGN NEEDED: Models use different class_id indexing (YOLO11n & RT-DETR R18VD = 0-indexed COCO-80 where person=0; TorchVision SSDLite = 1-indexed COCO-91 where person=1). Confirm canonical mapping with Person 1 & Person 3 before final integration."
+    }
+  ],
+  "table_rows": [
+    {
+      "model_key": "yolo11n",
+      "Model": "YOLO11n",
+      "Input": "640x640",
+      "Params_M": 2.62,
+      "Disk_MB": 5.35,
+      "Prev_Smoke50_mAP": 0.3584,
+      "P1_Full_mAP50_95": "PENDING",
+      "P1_Full_mAP50": "PENDING",
+      "Load_s": 0.066,
+      "Pre_ms_mean": 1.76,
+      "Inf_ms_mean": 11.273,
+      "Post_ms_mean": 2.029,
+      "E2E_ms_mean": 15.183,
+      "E2E_ms_median": 14.356,
+      "E2E_ms_p95": 16.681,
+      "Inf_FPS": 88.71,
+      "E2E_FPS": 65.86,
+      "Peak_VRAM_Alloc_MB": 86.01,
+      "Peak_VRAM_Res_MB": 128.0,
+      "Ref_Pct_8GB_VRAM": 1.56,
+      "RAM_Growth_MB": 36.02,
+      "Valid_Outputs": "50/50",
+      "Errors": 0,
+      "Class_ID_Scheme": "coco80_0_indexed",
+      "Person_ID": "[0]"
+    },
+    {
+      "model_key": "rtdetr_r18vd",
+      "Model": "RT-DETR R18VD",
+      "Input": "640x640",
+      "Params_M": 20.17,
+      "Disk_MB": 77.16,
+      "Prev_Smoke50_mAP": 0.435,
+      "P1_Full_mAP50_95": "PENDING",
+      "P1_Full_mAP50": "PENDING",
+      "Load_s": 0.43,
+      "Pre_ms_mean": 4.81,
+      "Inf_ms_mean": 38.628,
+      "Post_ms_mean": 1.352,
+      "E2E_ms_mean": 44.931,
+      "E2E_ms_median": 44.446,
+      "E2E_ms_p95": 48.373,
+      "Inf_FPS": 25.89,
+      "E2E_FPS": 22.26,
+      "Peak_VRAM_Alloc_MB": 215.38,
+      "Peak_VRAM_Res_MB": 302.0,
+      "Ref_Pct_8GB_VRAM": 3.69,
+      "RAM_Growth_MB": 6.38,
+      "Valid_Outputs": "50/50",
+      "Errors": 0,
+      "Class_ID_Scheme": "hf_id2label_coco80_0_indexed",
+      "Person_ID": "[0]"
+    },
+    {
+      "model_key": "ssdlite_mobilenet_v3_large",
+      "Model": "SSDLite MobileNetV3-Large",
+      "Input": "320x320",
+      "Params_M": 3.44,
+      "Disk_MB": 13.42,
+      "Prev_Smoke50_mAP": 0.2093,
+      "P1_Full_mAP50_95": "PENDING",
+      "P1_Full_mAP50": "PENDING",
+      "Load_s": 0.211,
+      "Pre_ms_mean": 0.918,
+      "Inf_ms_mean": 36.93,
+      "Post_ms_mean": 0.326,
+      "E2E_ms_mean": 38.303,
+      "E2E_ms_median": 37.594,
+      "E2E_ms_p95": 47.451,
+      "Inf_FPS": 27.08,
+      "E2E_FPS": 26.11,
+      "Peak_VRAM_Alloc_MB": 67.79,
+      "Peak_VRAM_Res_MB": 144.0,
+      "Ref_Pct_8GB_VRAM": 1.76,
+      "RAM_Growth_MB": 2.31,
+      "Valid_Outputs": "50/50",
+      "Errors": 0,
+      "Class_ID_Scheme": "torchvision_coco91_1_indexed",
+      "Person_ID": "[1]"
+    }
+  ]
+}

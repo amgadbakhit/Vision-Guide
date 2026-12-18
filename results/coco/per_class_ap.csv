@@ -1,0 +1,241 @@
+model,category_id,category_name,AP_50_95,AP_50
+YOLO11n,1,person,0.5217,0.7809
+YOLO11n,2,bicycle,0.2687,0.4802
+YOLO11n,3,car,0.3667,0.5914
+YOLO11n,4,motorcycle,0.4188,0.6762
+YOLO11n,5,airplane,0.683,0.8618
+YOLO11n,6,bus,0.6234,0.7547
+YOLO11n,7,train,0.6694,0.8489
+YOLO11n,8,truck,0.285,0.4269
+YOLO11n,9,boat,0.2201,0.4288
+YOLO11n,10,traffic light,0.2128,0.4202
+YOLO11n,11,fire hydrant,0.6202,0.7804
+YOLO11n,13,stop sign,0.6003,0.6679
+YOLO11n,14,parking meter,0.4688,0.6118
+YOLO11n,15,bench,0.2121,0.3185
+YOLO11n,16,bird,0.3015,0.4781
+YOLO11n,17,cat,0.6625,0.8458
+YOLO11n,18,dog,0.5683,0.7131
+YOLO11n,19,horse,0.5608,0.7501
+YOLO11n,20,sheep,0.4938,0.7379
+YOLO11n,21,cow,0.5046,0.7215
+YOLO11n,22,elephant,0.6458,0.8687
+YOLO11n,23,bear,0.73,0.9009
+YOLO11n,24,zebra,0.6533,0.8979
+YOLO11n,25,giraffe,0.6755,0.8901
+YOLO11n,27,backpack,0.1149,0.2223
+YOLO11n,28,umbrella,0.3744,0.5794
+YOLO11n,31,handbag,0.0915,0.1768
+YOLO11n,32,tie,0.2783,0.4559
+YOLO11n,33,suitcase,0.3664,0.5491
+YOLO11n,34,frisbee,0.6073,0.8086
+YOLO11n,35,skis,0.2112,0.4006
+YOLO11n,36,snowboard,0.2662,0.3698
+YOLO11n,37,sports ball,0.3518,0.4897
+YOLO11n,38,kite,0.4229,0.6285
+YOLO11n,39,baseball bat,0.2258,0.4493
+YOLO11n,40,baseball glove,0.3198,0.5473
+YOLO11n,41,skateboard,0.4588,0.6757
+YOLO11n,42,surfboard,0.3428,0.5611
+YOLO11n,43,tennis racket,0.4079,0.6879
+YOLO11n,44,bottle,0.3176,0.4897
+YOLO11n,46,wine glass,0.2848,0.4506
+YOLO11n,47,cup,0.3512,0.4945
+YOLO11n,48,fork,0.2607,0.3848
+YOLO11n,49,knife,0.1234,0.1987
+YOLO11n,50,spoon,0.0999,0.1604
+YOLO11n,51,bowl,0.4,0.5429
+YOLO11n,52,banana,0.2445,0.4244
+YOLO11n,53,apple,0.1635,0.2367
+YOLO11n,54,sandwich,0.3453,0.4592
+YOLO11n,55,orange,0.3055,0.4004
+YOLO11n,56,broccoli,0.2176,0.4287
+YOLO11n,57,carrot,0.1947,0.3315
+YOLO11n,58,hot dog,0.3505,0.5095
+YOLO11n,59,pizza,0.5065,0.6862
+YOLO11n,60,donut,0.4439,0.5842
+YOLO11n,61,cake,0.3354,0.5176
+YOLO11n,62,chair,0.2526,0.4242
+YOLO11n,63,couch,0.4165,0.5913
+YOLO11n,64,potted plant,0.228,0.4037
+YOLO11n,65,bed,0.4673,0.6694
+YOLO11n,67,dining table,0.3111,0.4649
+YOLO11n,70,toilet,0.6506,0.8133
+YOLO11n,72,tv,0.5285,0.7095
+YOLO11n,73,laptop,0.5689,0.7077
+YOLO11n,74,mouse,0.5432,0.7542
+YOLO11n,75,remote,0.1904,0.3332
+YOLO11n,76,keyboard,0.4607,0.6405
+YOLO11n,77,cell phone,0.2903,0.4262
+YOLO11n,78,microwave,0.5319,0.6671
+YOLO11n,79,oven,0.3437,0.5331
+YOLO11n,80,toaster,0.4423,0.6634
+YOLO11n,81,sink,0.3676,0.5566
+YOLO11n,82,refrigerator,0.5506,0.7307
+YOLO11n,84,book,0.1129,0.2485
+YOLO11n,85,clock,0.4504,0.647
+YOLO11n,86,vase,0.3063,0.4572
+YOLO11n,87,scissors,0.2767,0.3476
+YOLO11n,88,teddy bear,0.4268,0.6053
+YOLO11n,89,hair drier,0.0,0.0
+YOLO11n,90,toothbrush,0.1696,0.2693
+RT-DETR R18VD,1,person,0.5821,0.8335
+RT-DETR R18VD,2,bicycle,0.3316,0.567
+RT-DETR R18VD,3,car,0.4554,0.6879
+RT-DETR R18VD,4,motorcycle,0.513,0.7656
+RT-DETR R18VD,5,airplane,0.7388,0.9225
+RT-DETR R18VD,6,bus,0.7126,0.8209
+RT-DETR R18VD,7,train,0.721,0.8963
+RT-DETR R18VD,8,truck,0.3938,0.5643
+RT-DETR R18VD,9,boat,0.3104,0.5468
+RT-DETR R18VD,10,traffic light,0.282,0.5333
+RT-DETR R18VD,11,fire hydrant,0.7128,0.8767
+RT-DETR R18VD,13,stop sign,0.6781,0.7621
+RT-DETR R18VD,14,parking meter,0.5227,0.6931
+RT-DETR R18VD,15,bench,0.2673,0.3847
+RT-DETR R18VD,16,bird,0.4053,0.6119
+RT-DETR R18VD,17,cat,0.7632,0.9111
+RT-DETR R18VD,18,dog,0.6892,0.8319
+RT-DETR R18VD,19,horse,0.618,0.8106
+RT-DETR R18VD,20,sheep,0.5694,0.7827
+RT-DETR R18VD,21,cow,0.619,0.8304
+RT-DETR R18VD,22,elephant,0.7065,0.8911
+RT-DETR R18VD,23,bear,0.7993,0.9548
+RT-DETR R18VD,24,zebra,0.7242,0.9214
+RT-DETR R18VD,25,giraffe,0.7258,0.9035
+RT-DETR R18VD,27,backpack,0.1693,0.2882
+RT-DETR R18VD,28,umbrella,0.4383,0.6305
+RT-DETR R18VD,31,handbag,0.1732,0.291
+RT-DETR R18VD,32,tie,0.373,0.5861
+RT-DETR R18VD,33,suitcase,0.4594,0.6855
+RT-DETR R18VD,34,frisbee,0.704,0.8831
+RT-DETR R18VD,35,skis,0.3008,0.5292
+RT-DETR R18VD,36,snowboard,0.3937,0.5652
+RT-DETR R18VD,37,sports ball,0.4964,0.68
+RT-DETR R18VD,38,kite,0.4954,0.699
+RT-DETR R18VD,39,baseball bat,0.3675,0.6497
+RT-DETR R18VD,40,baseball glove,0.4084,0.6657
+RT-DETR R18VD,41,skateboard,0.5775,0.7863
+RT-DETR R18VD,42,surfboard,0.4666,0.6932
+RT-DETR R18VD,43,tennis racket,0.499,0.7768
+RT-DETR R18VD,44,bottle,0.4079,0.6008
+RT-DETR R18VD,46,wine glass,0.3848,0.5891
+RT-DETR R18VD,47,cup,0.4446,0.6001
+RT-DETR R18VD,48,fork,0.4309,0.5808
+RT-DETR R18VD,49,knife,0.2319,0.3647
+RT-DETR R18VD,50,spoon,0.225,0.3298
+RT-DETR R18VD,51,bowl,0.4486,0.585
+RT-DETR R18VD,52,banana,0.2774,0.4331
+RT-DETR R18VD,53,apple,0.2372,0.3332
+RT-DETR R18VD,54,sandwich,0.4055,0.5262
+RT-DETR R18VD,55,orange,0.3559,0.4664
+RT-DETR R18VD,56,broccoli,0.2619,0.4546
+RT-DETR R18VD,57,carrot,0.2491,0.385
+RT-DETR R18VD,58,hot dog,0.4059,0.5415
+RT-DETR R18VD,59,pizza,0.5744,0.7559
+RT-DETR R18VD,60,donut,0.5266,0.6686
+RT-DETR R18VD,61,cake,0.4239,0.6222
+RT-DETR R18VD,62,chair,0.325,0.5054
+RT-DETR R18VD,63,couch,0.4934,0.6421
+RT-DETR R18VD,64,potted plant,0.289,0.4821
+RT-DETR R18VD,65,bed,0.5319,0.6896
+RT-DETR R18VD,67,dining table,0.3324,0.4526
+RT-DETR R18VD,70,toilet,0.6548,0.8013
+RT-DETR R18VD,72,tv,0.6135,0.7821
+RT-DETR R18VD,73,laptop,0.642,0.7627
+RT-DETR R18VD,74,mouse,0.6535,0.8326
+RT-DETR R18VD,75,remote,0.3534,0.5496
+RT-DETR R18VD,76,keyboard,0.5735,0.7464
+RT-DETR R18VD,77,cell phone,0.3795,0.5641
+RT-DETR R18VD,78,microwave,0.6196,0.778
+RT-DETR R18VD,79,oven,0.3979,0.5803
+RT-DETR R18VD,80,toaster,0.4711,0.6182
+RT-DETR R18VD,81,sink,0.4165,0.6091
+RT-DETR R18VD,82,refrigerator,0.6184,0.755
+RT-DETR R18VD,84,book,0.1688,0.3256
+RT-DETR R18VD,85,clock,0.5274,0.7365
+RT-DETR R18VD,86,vase,0.4144,0.5902
+RT-DETR R18VD,87,scissors,0.3386,0.4721
+RT-DETR R18VD,88,teddy bear,0.5045,0.6665
+RT-DETR R18VD,89,hair drier,0.0144,0.0202
+RT-DETR R18VD,90,toothbrush,0.3439,0.4638
+SSDLite MobileNetV3-Large,1,person,0.2801,0.495
+SSDLite MobileNetV3-Large,2,bicycle,0.1351,0.2708
+SSDLite MobileNetV3-Large,3,car,0.1028,0.1974
+SSDLite MobileNetV3-Large,4,motorcycle,0.2695,0.4857
+SSDLite MobileNetV3-Large,5,airplane,0.4443,0.67
+SSDLite MobileNetV3-Large,6,bus,0.4633,0.6002
+SSDLite MobileNetV3-Large,7,train,0.5629,0.7668
+SSDLite MobileNetV3-Large,8,truck,0.1825,0.3025
+SSDLite MobileNetV3-Large,9,boat,0.091,0.1834
+SSDLite MobileNetV3-Large,10,traffic light,0.0332,0.0739
+SSDLite MobileNetV3-Large,11,fire hydrant,0.3822,0.5533
+SSDLite MobileNetV3-Large,13,stop sign,0.4091,0.4942
+SSDLite MobileNetV3-Large,14,parking meter,0.3081,0.4494
+SSDLite MobileNetV3-Large,15,bench,0.1224,0.2067
+SSDLite MobileNetV3-Large,16,bird,0.1163,0.192
+SSDLite MobileNetV3-Large,17,cat,0.5434,0.807
+SSDLite MobileNetV3-Large,18,dog,0.431,0.6088
+SSDLite MobileNetV3-Large,19,horse,0.3605,0.5906
+SSDLite MobileNetV3-Large,20,sheep,0.2218,0.4157
+SSDLite MobileNetV3-Large,21,cow,0.2284,0.3959
+SSDLite MobileNetV3-Large,22,elephant,0.4426,0.6976
+SSDLite MobileNetV3-Large,23,bear,0.5333,0.6983
+SSDLite MobileNetV3-Large,24,zebra,0.4458,0.712
+SSDLite MobileNetV3-Large,25,giraffe,0.507,0.76
+SSDLite MobileNetV3-Large,27,backpack,0.0243,0.0679
+SSDLite MobileNetV3-Large,28,umbrella,0.2064,0.3517
+SSDLite MobileNetV3-Large,31,handbag,0.0191,0.0398
+SSDLite MobileNetV3-Large,32,tie,0.1254,0.2274
+SSDLite MobileNetV3-Large,33,suitcase,0.1643,0.2989
+SSDLite MobileNetV3-Large,34,frisbee,0.1682,0.2891
+SSDLite MobileNetV3-Large,35,skis,0.0663,0.1669
+SSDLite MobileNetV3-Large,36,snowboard,0.1007,0.1997
+SSDLite MobileNetV3-Large,37,sports ball,0.0421,0.0871
+SSDLite MobileNetV3-Large,38,kite,0.1097,0.2326
+SSDLite MobileNetV3-Large,39,baseball bat,0.0791,0.2294
+SSDLite MobileNetV3-Large,40,baseball glove,0.0637,0.1324
+SSDLite MobileNetV3-Large,41,skateboard,0.2186,0.4104
+SSDLite MobileNetV3-Large,42,surfboard,0.171,0.3353
+SSDLite MobileNetV3-Large,43,tennis racket,0.1962,0.4007
+SSDLite MobileNetV3-Large,44,bottle,0.081,0.1585
+SSDLite MobileNetV3-Large,46,wine glass,0.1003,0.1881
+SSDLite MobileNetV3-Large,47,cup,0.1244,0.2023
+SSDLite MobileNetV3-Large,48,fork,0.1039,0.1827
+SSDLite MobileNetV3-Large,49,knife,0.0322,0.0622
+SSDLite MobileNetV3-Large,50,spoon,0.0287,0.0572
+SSDLite MobileNetV3-Large,51,bowl,0.2003,0.3118
+SSDLite MobileNetV3-Large,52,banana,0.1187,0.2449
+SSDLite MobileNetV3-Large,53,apple,0.0625,0.1113
+SSDLite MobileNetV3-Large,54,sandwich,0.251,0.3735
+SSDLite MobileNetV3-Large,55,orange,0.1586,0.2309
+SSDLite MobileNetV3-Large,56,broccoli,0.1252,0.2625
+SSDLite MobileNetV3-Large,57,carrot,0.0564,0.1368
+SSDLite MobileNetV3-Large,58,hot dog,0.1905,0.3565
+SSDLite MobileNetV3-Large,59,pizza,0.3736,0.5352
+SSDLite MobileNetV3-Large,60,donut,0.2119,0.3095
+SSDLite MobileNetV3-Large,61,cake,0.1764,0.3139
+SSDLite MobileNetV3-Large,62,chair,0.1034,0.2032
+SSDLite MobileNetV3-Large,63,couch,0.3364,0.5417
+SSDLite MobileNetV3-Large,64,potted plant,0.0911,0.1914
+SSDLite MobileNetV3-Large,65,bed,0.4063,0.6082
+SSDLite MobileNetV3-Large,67,dining table,0.2331,0.3593
+SSDLite MobileNetV3-Large,70,toilet,0.4718,0.7092
+SSDLite MobileNetV3-Large,72,tv,0.3631,0.5505
+SSDLite MobileNetV3-Large,73,laptop,0.4079,0.5742
+SSDLite MobileNetV3-Large,74,mouse,0.1429,0.2309
+SSDLite MobileNetV3-Large,75,remote,0.0461,0.0855
+SSDLite MobileNetV3-Large,76,keyboard,0.3135,0.5313
+SSDLite MobileNetV3-Large,77,cell phone,0.1327,0.1978
+SSDLite MobileNetV3-Large,78,microwave,0.2814,0.4186
+SSDLite MobileNetV3-Large,79,oven,0.281,0.4619
+SSDLite MobileNetV3-Large,80,toaster,0.1069,0.1188
+SSDLite MobileNetV3-Large,81,sink,0.1981,0.3406
+SSDLite MobileNetV3-Large,82,refrigerator,0.385,0.5813
+SSDLite MobileNetV3-Large,84,book,0.0209,0.0653
+SSDLite MobileNetV3-Large,85,clock,0.1729,0.3294
+SSDLite MobileNetV3-Large,86,vase,0.1371,0.2267
+SSDLite MobileNetV3-Large,87,scissors,0.2181,0.3078
+SSDLite MobileNetV3-Large,88,teddy bear,0.3105,0.5182
+SSDLite MobileNetV3-Large,89,hair drier,0.0,0.0
+SSDLite MobileNetV3-Large,90,toothbrush,0.0878,0.1537

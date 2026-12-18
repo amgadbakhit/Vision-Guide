@@ -1,0 +1,118 @@
+{
+  "run_tag": "kaggle_t4_reference",
+  "decision_status": "PROPOSED_NEW_DECISION_PENDING_REAL_VIDEO_VALIDATION",
+  "handover_note": "Tracking was NOT implemented in the original Handover. ByteTrack is proposed as primary candidate over SORT baseline, pending validation on real recorded street/camera video sequences.",
+  "official_metrics_claimed": "NONE \u2014 no GT tracks/MOTA/IDF1 claimed; operational test only.",
+  "shared_params_test1": {
+    "high_thresh": 0.35,
+    "low_thresh_bytetrack_only": 0.1,
+    "new_track_thresh_bytetrack": 0.4,
+    "iou_threshold": 0.25,
+    "max_age_or_track_buffer": 15,
+    "min_hits": 2,
+    "class_aware": true
+  },
+  "test1_controlled_stress": {
+    "sort": {
+      "tracker": "sort",
+      "frames": 200,
+      "valid_contracts": "200/200",
+      "visible_match_pct": 89.04,
+      "id_switches": 2,
+      "track_fragmentations": 3,
+      "unique_emitted_ids": 5,
+      "false_tracks": 0,
+      "mean_ms": 0.446,
+      "tracker_only_fps": 2241.0,
+      "per_actor": {
+        "A_person": {
+          "visible_frames": 180,
+          "matched_frames": 158,
+          "unique_ids": [
+            1,
+            4
+          ],
+          "id_switches": 1,
+          "fragmentations": 1
+        },
+        "B_person": {
+          "visible_frames": 180,
+          "matched_frames": 169,
+          "unique_ids": [
+            2
+          ],
+          "id_switches": 0,
+          "fragmentations": 1
+        },
+        "C_car": {
+          "visible_frames": 160,
+          "matched_frames": 136,
+          "unique_ids": [
+            3,
+            5
+          ],
+          "id_switches": 1,
+          "fragmentations": 1
+        }
+      }
+    },
+    "bytetrack": {
+      "tracker": "bytetrack",
+      "frames": 200,
+      "valid_contracts": "200/200",
+      "visible_match_pct": 93.08,
+      "id_switches": 1,
+      "track_fragmentations": 2,
+      "unique_emitted_ids": 4,
+      "false_tracks": 0,
+      "mean_ms": 0.377,
+      "tracker_only_fps": 2651.7,
+      "per_actor": {
+        "A_person": {
+          "visible_frames": 180,
+          "matched_frames": 179,
+          "unique_ids": [
+            1
+          ],
+          "id_switches": 0,
+          "fragmentations": 0
+        },
+        "B_person": {
+          "visible_frames": 180,
+          "matched_frames": 169,
+          "unique_ids": [
+            2
+          ],
+          "id_switches": 0,
+          "fragmentations": 1
+        },
+        "C_car": {
+          "visible_frames": 160,
+          "matched_frames": 136,
+          "unique_ids": [
+            3,
+            4
+          ],
+          "id_switches": 1,
+          "fragmentations": 1
+        }
+      }
+    }
+  },
+  "test2_e2e_smoke": {
+    "video_source": "/kaggle/working/vision_guide_p2/tracking_tests/step6_composed_e2e_test.mp4",
+    "video_origin": "synthetic_composed_coco_actors_smoke_only",
+    "detector": "yolo11n (conf_floor=0.10 fed to trackers)",
+    "frames_processed": 90,
+    "detector_mean_ms": 13.84,
+    "bytetrack_tracker_mean_ms": 0.267,
+    "sort_tracker_mean_ms": 0.237,
+    "bytetrack_pipeline_fps": 70.87,
+    "sort_pipeline_fps": 71.02,
+    "bytetrack_valid": "90/90",
+    "sort_valid": "90/90",
+    "bytetrack_unique_ids": 1,
+    "sort_unique_ids": 3
+  },
+  "when_to_consider_deepsort": "Both ByteTrack and SORT are motion-only and switch IDs after long full occlusions (> buffer frames). Consider DeepSORT (appearance Re-ID) only if real street tests show unacceptable ID switches that justify the extra GPU/latency overhead."
+}

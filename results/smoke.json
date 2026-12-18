@@ -1,0 +1,36 @@
+{
+  "gpu": "Quadro P4000",
+  "pipelines": [
+    {
+      "model": "fasterrcnn",
+      "depth": "midas_small",
+      "tracker": "sort",
+      "depth_shape": [
+        492,
+        740
+      ],
+      "tracks": 24,
+      "events": 63
+    },
+    {
+      "model": "yolo11n",
+      "depth": "depth_anything_v2_small",
+      "tracker": "bytetrack",
+      "depth_shape": [
+        492,
+        740
+      ],
+      "tracks": 17,
+      "events": 49
+    }
+  ],
+  "windows_sapi_wav_bytes": {
+    "en-US": 0,
+    "ar-EG": 0
+  },
+  "video": {
+    "frames": 4,
+    "tracks": 5,
+    "mp4_bytes": 174072
+  }
+}

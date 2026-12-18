@@ -1,0 +1,100 @@
+{
+  "config": {
+    "notebook_version": "v6",
+    "seed": 42,
+    "evaluation_confidence_threshold": 0.001,
+    "deployment_confidence_threshold": 0.35,
+    "warmup_runs": 3,
+    "batch_size": 1,
+    "max_images": 50,
+    "output_dir": "/kaggle/working/detection_comparison_v6"
+  },
+  "v5_baseline": {
+    "YOLO11n": {
+      "map_50_95": 0.3584,
+      "fps_cuda_event": 46.82,
+      "avg_latency_ms_cuda_event": 21.36
+    },
+    "RT-DETR R18VD": {
+      "map_50_95": 0.435,
+      "fps_cuda_event": 21.87,
+      "avg_latency_ms_cuda_event": 45.73
+    },
+    "SSDLite MobileNetV3-Large": {
+      "map_50_95": 0.2093,
+      "fps_cuda_event": 21.82,
+      "avg_latency_ms_cuda_event": 45.84
+    }
+  },
+  "models": [
+    {
+      "model": "YOLO11n",
+      "images_tested": 50,
+      "deployment_conf_th": 0.35,
+      "e2e_mean_latency_ms": 12.14,
+      "e2e_median_latency_ms": 12.01,
+      "e2e_p95_latency_ms": 13.4,
+      "e2e_fps": 82.36,
+      "gpu_event_mean_ms": 12.08,
+      "inference_peak_vram_mb": 75.97,
+      "avg_detections_per_image": 4.28,
+      "mean_confidence": 0.672,
+      "out_of_bounds_boxes_final": 0,
+      "model_load_time_s": 1.031,
+      "actual_input_resolution": "640x640 (letterbox)",
+      "measured_params": 2624080,
+      "weight_size_mb": 5.35,
+      "total_peak_vram_mb": 75.97,
+      "eval_conf_th": 0.001,
+      "mAP_50_95": 0.4518,
+      "mAP_50": 0.6024,
+      "unmapped_labels_count": 0
+    },
+    {
+      "model": "RT-DETR R18VD",
+      "images_tested": 50,
+      "deployment_conf_th": 0.35,
+      "e2e_mean_latency_ms": 45.39,
+      "e2e_median_latency_ms": 44.96,
+      "e2e_p95_latency_ms": 48.78,
+      "e2e_fps": 22.03,
+      "gpu_event_mean_ms": 45.34,
+      "inference_peak_vram_mb": 207.84,
+      "avg_detections_per_image": 8.94,
+      "mean_confidence": 0.613,
+      "out_of_bounds_boxes_final": 0,
+      "model_load_time_s": 2.313,
+      "actual_input_resolution": "640x640 (RTDetrImageProcessor)",
+      "measured_params": 20174608,
+      "weight_size_mb": 77.09,
+      "total_peak_vram_mb": 207.84,
+      "eval_conf_th": 0.001,
+      "mAP_50_95": 0.563,
+      "mAP_50": 0.7313,
+      "unmapped_labels_count": 1
+    },
+    {
+      "model": "SSDLite MobileNetV3-Large",
+      "images_tested": 50,
+      "deployment_conf_th": 0.35,
+      "e2e_mean_latency_ms": 44.89,
+      "e2e_median_latency_ms": 42.45,
+      "e2e_p95_latency_ms": 54.26,
+      "e2e_fps": 22.28,
+      "gpu_event_mean_ms": 44.84,
+      "inference_peak_vram_mb": 83.66,
+      "avg_detections_per_image": 3.12,
+      "mean_confidence": 0.711,
+      "out_of_bounds_boxes_final": 0,
+      "model_load_time_s": 0.512,
+      "actual_input_resolution": "320x320 (official weights.transforms)",
+      "measured_params": 3440060,
+      "weight_size_mb": 13.25,
+      "total_peak_vram_mb": 83.66,
+      "eval_conf_th": 0.001,
+      "mAP_50_95": 0.2826,
+      "mAP_50": 0.4255,
+      "unmapped_labels_count": 0
+    }
+  ]
+}

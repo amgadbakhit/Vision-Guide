@@ -1,0 +1,7 @@
+model,phase,original_boxes,original_oob_boxes,clipped_boxes,invalid_boxes_removed,valid_final_boxes,final_oob_boxes
+YOLO11n,evaluation_0.001,5033,0,0,1,5032,0
+YOLO11n,deployment_0.35,214,0,0,0,214,0
+RT-DETR R18VD,evaluation_0.001,15000,2190,2190,0,15000,0
+RT-DETR R18VD,deployment_0.35,447,56,56,0,447,0
+SSDLite MobileNetV3-Large,evaluation_0.001,14892,0,0,0,14892,0
+SSDLite MobileNetV3-Large,deployment_0.35,156,0,0,0,156,0

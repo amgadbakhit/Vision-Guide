@@ -1,0 +1,4 @@
+model,dataset,images_evaluated,conf_threshold,iou_threshold,TP,FP,FN,Precision,Recall,F1_score,AR_maxDets_100_at_conf_0.001,notes
+YOLO11n,COCO val2017,5000,0.35,0.50,NOT AVAILABLE,NOT AVAILABLE,NOT AVAILABLE,NOT AVAILABLE,NOT AVAILABLE,NOT AVAILABLE,0.5296,Raw 5000-img per-box predictions and local COCO val2017 dataset not present locally; AR@100 is from full_evaluation_summary.json at conf=0.001.
+RT-DETR R18VD,COCO val2017,5000,0.35,0.50,NOT AVAILABLE,NOT AVAILABLE,NOT AVAILABLE,NOT AVAILABLE,NOT AVAILABLE,NOT AVAILABLE,0.6872,Raw 5000-img per-box predictions and local COCO val2017 dataset not present locally; AR@100 is from full_evaluation_summary.json at conf=0.001.
+SSDLite MobileNetV3-Large,COCO val2017,5000,0.35,0.50,NOT AVAILABLE,NOT AVAILABLE,NOT AVAILABLE,NOT AVAILABLE,NOT AVAILABLE,NOT AVAILABLE,0.3338,Raw 5000-img per-box predictions and local COCO val2017 dataset not present locally; AR@100 is from full_evaluation_summary.json at conf=0.001.

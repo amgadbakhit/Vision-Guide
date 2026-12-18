@@ -1,0 +1,624 @@
+{
+  "subset_name": "coco_val2017_fixed_50",
+  "dataset": "awsaf49/coco-2017-dataset",
+  "split": "val2017",
+  "seed": 42,
+  "count": 50,
+  "note": "Fixed subset of image IDs and relative filenames for reproducible latency, memory, and depth comparisons across Kaggle Tesla T4 and local Windows Quadro P4000. NOT a 5,000-image Full COCO Evaluation.",
+  "images": [
+    {
+      "image_id": 534270,
+      "file_name": "000000534270.jpg",
+      "width": 521,
+      "height": 421,
+      "num_annotations": 10,
+      "categories_present": [
+        "boat",
+        "dog",
+        "person",
+        "umbrella"
+      ]
+    },
+    {
+      "image_id": 381971,
+      "file_name": "000000381971.jpg",
+      "width": 640,
+      "height": 427,
+      "num_annotations": 16,
+      "categories_present": [
+        "backpack",
+        "car",
+        "fire hydrant",
+        "handbag",
+        "horse",
+        "person",
+        "stop sign"
+      ]
+    },
+    {
+      "image_id": 214869,
+      "file_name": "000000214869.jpg",
+      "width": 640,
+      "height": 480,
+      "num_annotations": 2,
+      "categories_present": [
+        "cell phone",
+        "person"
+      ]
+    },
+    {
+      "image_id": 39785,
+      "file_name": "000000039785.jpg",
+      "width": 500,
+      "height": 375,
+      "num_annotations": 6,
+      "categories_present": [
+        "bench",
+        "person",
+        "surfboard"
+      ]
+    },
+    {
+      "image_id": 140076,
+      "file_name": "000000140076.jpg",
+      "width": 500,
+      "height": 375,
+      "num_annotations": 21,
+      "categories_present": [
+        "bottle",
+        "chair",
+        "dining table",
+        "vase",
+        "wine glass"
+      ]
+    },
+    {
+      "image_id": 433980,
+      "file_name": "000000433980.jpg",
+      "width": 375,
+      "height": 500,
+      "num_annotations": 2,
+      "categories_present": [
+        "cell phone",
+        "person"
+      ]
+    },
+    {
+      "image_id": 61747,
+      "file_name": "000000061747.jpg",
+      "width": 640,
+      "height": 574,
+      "num_annotations": 2,
+      "categories_present": [
+        "person",
+        "skis"
+      ]
+    },
+    {
+      "image_id": 206218,
+      "file_name": "000000206218.jpg",
+      "width": 640,
+      "height": 480,
+      "num_annotations": 2,
+      "categories_present": [
+        "keyboard",
+        "laptop"
+      ]
+    },
+    {
+      "image_id": 338532,
+      "file_name": "000000338532.jpg",
+      "width": 375,
+      "height": 500,
+      "num_annotations": 3,
+      "categories_present": [
+        "giraffe",
+        "person"
+      ]
+    },
+    {
+      "image_id": 157390,
+      "file_name": "000000157390.jpg",
+      "width": 640,
+      "height": 480,
+      "num_annotations": 22,
+      "categories_present": [
+        "bowl",
+        "broccoli",
+        "carrot",
+        "dining table"
+      ]
+    },
+    {
+      "image_id": 9772,
+      "file_name": "000000009772.jpg",
+      "width": 550,
+      "height": 640,
+      "num_annotations": 4,
+      "categories_present": [
+        "person",
+        "sink",
+        "tv"
+      ]
+    },
+    {
+      "image_id": 249786,
+      "file_name": "000000249786.jpg",
+      "width": 640,
+      "height": 428,
+      "num_annotations": 12,
+      "categories_present": [
+        "person",
+        "skis"
+      ]
+    },
+    {
+      "image_id": 81594,
+      "file_name": "000000081594.jpg",
+      "width": 478,
+      "height": 640,
+      "num_annotations": 3,
+      "categories_present": [
+        "handbag",
+        "person",
+        "umbrella"
+      ]
+    },
+    {
+      "image_id": 206411,
+      "file_name": "000000206411.jpg",
+      "width": 640,
+      "height": 480,
+      "num_annotations": 2,
+      "categories_present": [
+        "person",
+        "toilet"
+      ]
+    },
+    {
+      "image_id": 560911,
+      "file_name": "000000560911.jpg",
+      "width": 481,
+      "height": 640,
+      "num_annotations": 5,
+      "categories_present": [
+        "cell phone",
+        "couch",
+        "person",
+        "suitcase"
+      ]
+    },
+    {
+      "image_id": 498709,
+      "file_name": "000000498709.jpg",
+      "width": 640,
+      "height": 425,
+      "num_annotations": 4,
+      "categories_present": [
+        "car",
+        "motorcycle"
+      ]
+    },
+    {
+      "image_id": 147725,
+      "file_name": "000000147725.jpg",
+      "width": 640,
+      "height": 393,
+      "num_annotations": 10,
+      "categories_present": [
+        "bus",
+        "car",
+        "person",
+        "truck"
+      ]
+    },
+    {
+      "image_id": 391375,
+      "file_name": "000000391375.jpg",
+      "width": 640,
+      "height": 459,
+      "num_annotations": 2,
+      "categories_present": [
+        "bench",
+        "person"
+      ]
+    },
+    {
+      "image_id": 416343,
+      "file_name": "000000416343.jpg",
+      "width": 427,
+      "height": 640,
+      "num_annotations": 7,
+      "categories_present": [
+        "book",
+        "chair",
+        "person",
+        "surfboard"
+      ]
+    },
+    {
+      "image_id": 311303,
+      "file_name": "000000311303.jpg",
+      "width": 640,
+      "height": 427,
+      "num_annotations": 8,
+      "categories_present": [
+        "chair",
+        "cup",
+        "dining table",
+        "knife",
+        "person",
+        "sandwich"
+      ]
+    },
+    {
+      "image_id": 455716,
+      "file_name": "000000455716.jpg",
+      "width": 640,
+      "height": 433,
+      "num_annotations": 4,
+      "categories_present": [
+        "backpack",
+        "handbag",
+        "motorcycle"
+      ]
+    },
+    {
+      "image_id": 171382,
+      "file_name": "000000171382.jpg",
+      "width": 640,
+      "height": 426,
+      "num_annotations": 36,
+      "categories_present": [
+        "backpack",
+        "car",
+        "cell phone",
+        "handbag",
+        "person",
+        "skateboard",
+        "traffic light",
+        "umbrella"
+      ]
+    },
+    {
+      "image_id": 432085,
+      "file_name": "000000432085.jpg",
+      "width": 500,
+      "height": 375,
+      "num_annotations": 5,
+      "categories_present": [
+        "bottle",
+        "mouse",
+        "person",
+        "sandwich"
+      ]
+    },
+    {
+      "image_id": 420916,
+      "file_name": "000000420916.jpg",
+      "width": 640,
+      "height": 400,
+      "num_annotations": 5,
+      "categories_present": [
+        "backpack",
+        "bench",
+        "person"
+      ]
+    },
+    {
+      "image_id": 73946,
+      "file_name": "000000073946.jpg",
+      "width": 640,
+      "height": 428,
+      "num_annotations": 5,
+      "categories_present": [
+        "bed",
+        "person",
+        "surfboard"
+      ]
+    },
+    {
+      "image_id": 22705,
+      "file_name": "000000022705.jpg",
+      "width": 482,
+      "height": 640,
+      "num_annotations": 5,
+      "categories_present": [
+        "bottle",
+        "bowl",
+        "person",
+        "refrigerator",
+        "wine glass"
+      ]
+    },
+    {
+      "image_id": 172595,
+      "file_name": "000000172595.jpg",
+      "width": 640,
+      "height": 360,
+      "num_annotations": 15,
+      "categories_present": [
+        "backpack",
+        "book",
+        "bottle",
+        "cell phone",
+        "chair",
+        "handbag",
+        "keyboard",
+        "laptop",
+        "mouse",
+        "tv"
+      ]
+    },
+    {
+      "image_id": 294831,
+      "file_name": "000000294831.jpg",
+      "width": 640,
+      "height": 361,
+      "num_annotations": 5,
+      "categories_present": [
+        "cup",
+        "dining table",
+        "laptop",
+        "person",
+        "pizza"
+      ]
+    },
+    {
+      "image_id": 60507,
+      "file_name": "000000060507.jpg",
+      "width": 640,
+      "height": 427,
+      "num_annotations": 19,
+      "categories_present": [
+        "baseball bat",
+        "baseball glove",
+        "cell phone",
+        "chair",
+        "person",
+        "sports ball"
+      ]
+    },
+    {
+      "image_id": 422836,
+      "file_name": "000000422836.jpg",
+      "width": 320,
+      "height": 240,
+      "num_annotations": 22,
+      "categories_present": [
+        "chair",
+        "dining table",
+        "person",
+        "potted plant",
+        "suitcase"
+      ]
+    },
+    {
+      "image_id": 191471,
+      "file_name": "000000191471.jpg",
+      "width": 640,
+      "height": 480,
+      "num_annotations": 1,
+      "categories_present": [
+        "stop sign"
+      ]
+    },
+    {
+      "image_id": 177934,
+      "file_name": "000000177934.jpg",
+      "width": 640,
+      "height": 480,
+      "num_annotations": 18,
+      "categories_present": [
+        "bottle",
+        "car",
+        "motorcycle",
+        "person",
+        "truck"
+      ]
+    },
+    {
+      "image_id": 572620,
+      "file_name": "000000572620.jpg",
+      "width": 640,
+      "height": 427,
+      "num_annotations": 16,
+      "categories_present": [
+        "bottle",
+        "person",
+        "skateboard"
+      ]
+    },
+    {
+      "image_id": 323751,
+      "file_name": "000000323751.jpg",
+      "width": 640,
+      "height": 424,
+      "num_annotations": 9,
+      "categories_present": [
+        "bench",
+        "person",
+        "tie",
+        "traffic light",
+        "train"
+      ]
+    },
+    {
+      "image_id": 109976,
+      "file_name": "000000109976.jpg",
+      "width": 640,
+      "height": 480,
+      "num_annotations": 7,
+      "categories_present": [
+        "bottle",
+        "microwave",
+        "oven"
+      ]
+    },
+    {
+      "image_id": 443969,
+      "file_name": "000000443969.jpg",
+      "width": 612,
+      "height": 612,
+      "num_annotations": 7,
+      "categories_present": [
+        "person",
+        "umbrella"
+      ]
+    },
+    {
+      "image_id": 559513,
+      "file_name": "000000559513.jpg",
+      "width": 640,
+      "height": 421,
+      "num_annotations": 5,
+      "categories_present": [
+        "bottle",
+        "dining table",
+        "fork",
+        "knife"
+      ]
+    },
+    {
+      "image_id": 1268,
+      "file_name": "000000001268.jpg",
+      "width": 640,
+      "height": 427,
+      "num_annotations": 11,
+      "categories_present": [
+        "backpack",
+        "bird",
+        "boat",
+        "cell phone",
+        "handbag",
+        "person"
+      ]
+    },
+    {
+      "image_id": 411530,
+      "file_name": "000000411530.jpg",
+      "width": 640,
+      "height": 480,
+      "num_annotations": 21,
+      "categories_present": [
+        "backpack",
+        "person",
+        "skis",
+        "snowboard"
+      ]
+    },
+    {
+      "image_id": 407650,
+      "file_name": "000000407650.jpg",
+      "width": 640,
+      "height": 428,
+      "num_annotations": 2,
+      "categories_present": [
+        "person",
+        "snowboard"
+      ]
+    },
+    {
+      "image_id": 68933,
+      "file_name": "000000068933.jpg",
+      "width": 500,
+      "height": 313,
+      "num_annotations": 3,
+      "categories_present": [
+        "zebra"
+      ]
+    },
+    {
+      "image_id": 235252,
+      "file_name": "000000235252.jpg",
+      "width": 640,
+      "height": 427,
+      "num_annotations": 3,
+      "categories_present": [
+        "giraffe"
+      ]
+    },
+    {
+      "image_id": 155154,
+      "file_name": "000000155154.jpg",
+      "width": 375,
+      "height": 500,
+      "num_annotations": 1,
+      "categories_present": [
+        "toilet"
+      ]
+    },
+    {
+      "image_id": 124975,
+      "file_name": "000000124975.jpg",
+      "width": 640,
+      "height": 425,
+      "num_annotations": 2,
+      "categories_present": [
+        "zebra"
+      ]
+    },
+    {
+      "image_id": 451150,
+      "file_name": "000000451150.jpg",
+      "width": 480,
+      "height": 640,
+      "num_annotations": 6,
+      "categories_present": [
+        "donut"
+      ]
+    },
+    {
+      "image_id": 267300,
+      "file_name": "000000267300.jpg",
+      "width": 640,
+      "height": 480,
+      "num_annotations": 3,
+      "categories_present": [
+        "bed",
+        "dog",
+        "potted plant"
+      ]
+    },
+    {
+      "image_id": 198960,
+      "file_name": "000000198960.jpg",
+      "width": 640,
+      "height": 425,
+      "num_annotations": 3,
+      "categories_present": [
+        "sheep"
+      ]
+    },
+    {
+      "image_id": 320632,
+      "file_name": "000000320632.jpg",
+      "width": 640,
+      "height": 480,
+      "num_annotations": 6,
+      "categories_present": [
+        "zebra"
+      ]
+    },
+    {
+      "image_id": 325527,
+      "file_name": "000000325527.jpg",
+      "width": 500,
+      "height": 374,
+      "num_annotations": 1,
+      "categories_present": [
+        "teddy bear"
+      ]
+    },
+    {
+      "image_id": 317024,
+      "file_name": "000000317024.jpg",
+      "width": 640,
+      "height": 480,
+      "num_annotations": 1,
+      "categories_present": [
+        "zebra"
+      ]
+    }
+  ]
+}

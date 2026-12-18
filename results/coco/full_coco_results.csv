@@ -1,0 +1,4 @@
+model,images_tested,deployment_conf_th,e2e_mean_latency_ms,e2e_median_latency_ms,e2e_p95_latency_ms,e2e_fps,gpu_event_mean_ms,inference_peak_vram_mb,avg_detections_per_image,mean_confidence,out_of_bounds_boxes_final,model_load_time_s,actual_input_resolution,measured_params,weight_size_mb,total_peak_vram_mb,eval_conf_th,mAP_50_95,mAP_50,unmapped_labels_count
+YOLO11n,5000,0.35,12.18,12.06,14.13,82.08,12.13,76.0,4.02,0.673,0,1.033,640x640 (letterbox),2624080,5.35,76.0,0.001,0.383,0.5502,0
+RT-DETR R18VD,5000,0.35,45.59,45.41,47.55,21.93,45.54,207.84,8.13,0.622,0,3.469,640x640 (RTDetrImageProcessor),20174608,77.09,207.84,0.001,0.4642,0.6372,0
+SSDLite MobileNetV3-Large,5000,0.35,44.01,42.97,54.99,22.72,43.96,108.98,2.73,0.743,0,0.879,320x320 (official weights.transforms),3440060,13.25,108.98,0.001,0.2127,0.343,0

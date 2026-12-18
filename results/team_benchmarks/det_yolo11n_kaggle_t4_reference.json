@@ -1,0 +1,96 @@
+{
+  "model_name": "yolo11n",
+  "run_tag": "kaggle_t4_reference",
+  "hardware": {
+    "os": "Linux 6.18.55+",
+    "gpu_name": "Tesla T4",
+    "vram_gb": 14.56,
+    "torch": "2.11.0+cu130",
+    "cuda_runtime": "13.0",
+    "system_ram_gb": 31.35
+  },
+  "batch_size": 1,
+  "timing_method": "cuda_events_synced",
+  "io_excluded_from_timer": true,
+  "warmup_runs": 8,
+  "repeats": 2,
+  "timed_iterations": 100,
+  "error_count": 0,
+  "errors_sample": [],
+  "output_validation": {
+    "checked": 50,
+    "passed": 50
+  },
+  "load_stats": {
+    "load_time_s": 0.066,
+    "rss_before_mb": 1594.39,
+    "rss_after_mb": 1594.41,
+    "ram_delta_mb": 0.02,
+    "vram_after_load_mb": 18.37,
+    "vram_delta_load_mb": 10.24,
+    "vram_peak_load_mb": 18.37
+  },
+  "subset": {
+    "subset_name": "coco_val2017_fixed_50",
+    "count": 50,
+    "seed": 42,
+    "subset_sha256": "a27a261d50fc1d4c7e16bcb0ce7bd7e2ff25f9aef01bf0507eb6632df09b60d1"
+  },
+  "latency_preprocess": {
+    "mean_ms": 1.76,
+    "median_ms": 1.605,
+    "p95_ms": 2.378,
+    "min_ms": 1.408,
+    "max_ms": 3.404,
+    "std_ms": 0.369
+  },
+  "latency_inference": {
+    "mean_ms": 11.273,
+    "median_ms": 11.041,
+    "p95_ms": 12.77,
+    "min_ms": 10.242,
+    "max_ms": 13.584,
+    "std_ms": 0.749
+  },
+  "latency_postprocess": {
+    "mean_ms": 2.029,
+    "median_ms": 1.331,
+    "p95_ms": 1.794,
+    "min_ms": 0.402,
+    "max_ms": 67.776,
+    "std_ms": 6.612
+  },
+  "latency_end_to_end": {
+    "mean_ms": 15.183,
+    "median_ms": 14.356,
+    "p95_ms": 16.681,
+    "min_ms": 13.209,
+    "max_ms": 81.071,
+    "std_ms": 6.688
+  },
+  "fps_inference_only": 88.71,
+  "fps_end_to_end": 65.86,
+  "memory": {
+    "peak_vram_allocated_mb": 86.01,
+    "peak_vram_reserved_mb": 128.0,
+    "rss_baseline_mb": 1795.85,
+    "peak_rss_mb": 1831.87,
+    "rss_growth_mb": 36.02
+  },
+  "extra_meta": {
+    "display_name": "YOLO11n",
+    "source": "ultralytics:yolo11n.pt (local cached)",
+    "input_size": 640,
+    "precision": "FP32",
+    "conf_threshold": 0.25,
+    "params_m": 2.62,
+    "weight_size_mb": 5.35,
+    "class_id_scheme": "coco80_0_indexed",
+    "person_class_id": [
+      0
+    ],
+    "timing_note": "Preprocess=LetterBox+CHW+to(device); Infer=raw PyTorch forward; Postprocess=NMS+scale_boxes",
+    "images_with_detections_rep0": 0,
+    "total_detections_rep0": 0
+  }
+}

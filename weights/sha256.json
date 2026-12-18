@@ -1,0 +1,10 @@
+{
+  "weights/fasterrcnn_best.pt": "ae81028b8aa2043337a921418eddcc7df94485c5eee81b9d1ec271f6ec96a905",
+  "weights/midas_small_state.pt": "9b09e995acdd986111cc9f900ab114b79d851de8998d3a68280a94f1bc17e241",
+  "weights/rtdetr_r18vd_vision_guide.pt": "0b39ea35241ece3560d8d99a5ab71289a52db1746a1f0312cced31b6fae6ffe8",
+  "weights/ssdlite_mobilenetv3_vision_guide.pt": "08cc8e56b7f3ad71e0551bd0a7a414ae49c9fcb8840cfc568c53bbbc30b2bd4c",
+  "weights/yolo11n_vision_guide.pt": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "weights/depth_anything/config.json": "56e1070aacec500a27f044c19b0efdfc08ea35a56ef98190492dbe61e51b0d26",
+  "weights/depth_anything/model.safetensors": "3152477ce0d8d6978d76b995120de97cb5b928701fd0f817769f59e249a16b70",
+  "weights/depth_anything/preprocessor_config.json": "678a2d241a60a0ce5291b2bf12def68649496be4d9fe0905223f4e86bab921a0"
+}
